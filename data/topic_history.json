@@ -1,12 +1,5 @@
 [
   {
-    "topic": "Physical AI",
-    "title": "피지컬 AI: 로봇·자동화 혁명의 핵심",
-    "url": "",
-    "tags": "Physical AI, 로보틱스, 산업자동화, 임바디드AI, 실시간AI, KPC정보관리기술사",
-    "date": "2026-10-30T00:49:04.950112"
-  },
-  {
     "topic": "AI Governance",
     "title": "AI 거버넌스 구축 핵심 전략: 규제·편향·보안 완벽 대비",
     "url": "",
@@ -75,5 +68,12 @@
     "url": "",
     "tags": "LLM 추론, AI 추론 최적화, KV 캐시, 배치 추론, vLLM, KPC정보관리기술사",
     "date": "2026-11-28T03:01:50.096978"
+  },
+  {
+    "topic": "Physical AI",
+    "title": "피지컬 AI, 제조·로봇 움직이는 실체형 AI",
+    "url": "",
+    "tags": "Physical AI, 피지컬 AI, 로봇 AI, 제조 AI, 디지털 트윈, KPC정보관리기술사",
+    "date": "2026-11-29T01:47:52.857854"
   }
 ]
