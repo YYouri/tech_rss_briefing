@@ -1,12 +1,5 @@
 [
   {
-    "topic": "AI Governance",
-    "title": "AI 거버넌스 구축 핵심 전략: 규제·편향·보안 완벽 대비",
-    "url": "",
-    "tags": "AI거버넌스, AI규제대응, 책임있는AI, AI편향탐지, 엔터프라이즈AI, KPC정보관리기술사",
-    "date": "2026-10-31T00:19:31.461828"
-  },
-  {
     "topic": "Quantum Computing",
     "title": "양자 컴퓨팅 상용화 임박, 기업 생존 전략",
     "url": "",
@@ -75,5 +68,12 @@
     "url": "",
     "tags": "Physical AI, 피지컬 AI, 로봇 AI, 제조 AI, 디지털 트윈, KPC정보관리기술사",
     "date": "2026-11-29T01:47:52.857854"
+  },
+  {
+    "topic": "AI Governance",
+    "title": "AI Governance 기업 통제와 책임 체계",
+    "url": "",
+    "tags": "AI Governance, AI 거버넌스, 기업 AI, AI 책임, AI 통제, KPC정보관리기술사",
+    "date": "2026-11-30T02:23:00.120028"
   }
 ]
