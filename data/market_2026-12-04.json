@@ -7,44 +7,44 @@
       "price": 24773.02,
       "prev": 24689.01,
       "chg_pct": 0.34,
-      "volume": 8871433000,
+      "volume": 9976972000,
       "market_date_us": "12/03"
     },
     "^GSPC": {
       "symbol": "^GSPC",
       "name": "S&P500",
       "kind": "index",
-      "price": 7405.89,
+      "price": 7405.98,
       "prev": 7401.26,
       "chg_pct": 0.06,
-      "volume": 2985652000,
+      "volume": 3076759000,
       "market_date_us": "12/03"
     },
     "^DJI": {
       "symbol": "^DJI",
       "name": "다우존스",
       "kind": "index",
-      "price": 51156.4,
+      "price": 51156.87,
       "prev": 51257.32,
       "chg_pct": -0.2,
-      "volume": 567474373,
+      "volume": 585967730,
       "market_date_us": "12/03"
     },
     "^VIX": {
       "symbol": "^VIX",
       "name": "VIX",
       "kind": "index",
-      "price": 18.62,
-      "prev": 18.38,
-      "chg_pct": 1.31,
+      "price": 20.6,
+      "prev": 18.46,
+      "chg_pct": 11.59,
       "volume": 0,
-      "market_date_us": "12/03"
+      "market_date_us": "12/04"
     },
     "^SOX": {
       "symbol": "^SOX",
       "name": "필라델피아반도체지수",
       "kind": "index",
-      "price": 10002.26,
+      "price": 10002.29,
       "prev": 9626.8,
       "chg_pct": 3.9,
       "volume": 0,
@@ -54,41 +54,41 @@
       "symbol": "DX-Y.NYB",
       "name": "달러인덱스",
       "kind": "macro",
-      "price": 105.06,
-      "prev": 104.84,
-      "chg_pct": 0.21,
+      "price": 105.24,
+      "prev": 105.04,
+      "chg_pct": 0.19,
       "volume": 0,
-      "market_date_us": "12/03"
+      "market_date_us": "12/04"
     },
     "CL=F": {
       "symbol": "CL=F",
       "name": "WTI유가",
       "kind": "macro",
-      "price": 84.21,
-      "prev": 86.99,
-      "chg_pct": -3.2,
-      "volume": 160936,
-      "market_date_us": "12/03"
+      "price": 82.57,
+      "prev": 84.36,
+      "chg_pct": -2.12,
+      "volume": 44943,
+      "market_date_us": "12/04"
     },
     "GC=F": {
       "symbol": "GC=F",
       "name": "금선물",
       "kind": "macro",
-      "price": 3767.7,
-      "prev": 3679.5,
-      "chg_pct": 2.4,
-      "volume": 206691,
-      "market_date_us": "12/03"
+      "price": 3667.9,
+      "prev": 3770.9,
+      "chg_pct": -2.73,
+      "volume": 67934,
+      "market_date_us": "12/04"
     },
     "USDKRW=X": {
       "symbol": "USDKRW=X",
       "name": "원달러환율",
       "kind": "macro",
-      "price": 1318.62,
-      "prev": 1318.62,
+      "price": 1321.98,
+      "prev": 1321.98,
       "chg_pct": 0.0,
       "volume": 0,
-      "market_date_us": "12/03"
+      "market_date_us": "12/04"
     },
     "QQQ": {
       "symbol": "QQQ",
@@ -97,7 +97,7 @@
       "price": 672.16,
       "prev": 666.26,
       "chg_pct": 0.89,
-      "volume": 35797996,
+      "volume": 38002096,
       "market_date_us": "12/03"
     },
     "SOXX": {
@@ -107,27 +107,27 @@
       "price": 147.3,
       "prev": 141.16,
       "chg_pct": 4.35,
-      "volume": 33777380,
+      "volume": 34707650,
       "market_date_us": "12/03"
     },
     "XLF": {
       "symbol": "XLF",
       "name": "금융 ETF",
       "kind": "etf",
-      "price": 56.59,
+      "price": 56.6,
       "prev": 57.21,
-      "chg_pct": -1.08,
-      "volume": 38506015,
+      "chg_pct": -1.07,
+      "volume": 38596130,
       "market_date_us": "12/03"
     },
     "EWY": {
       "symbol": "EWY",
       "name": "한국 ETF(EWY)",
       "kind": "kr_proxy",
-      "price": 155.18,
+      "price": 155.19,
       "prev": 148.3,
-      "chg_pct": 4.64,
-      "volume": 15789512,
+      "chg_pct": 4.65,
+      "volume": 16832869,
       "market_date_us": "12/03"
     },
     "NVDA": {
@@ -137,7 +137,7 @@
       "price": 150.57,
       "prev": 151.72,
       "chg_pct": -0.76,
-      "volume": 254873098,
+      "volume": 262985282,
       "market_date_us": "12/03"
     },
     "AMD": {
@@ -147,7 +147,7 @@
       "price": 490.43,
       "prev": 457.75,
       "chg_pct": 7.14,
-      "volume": 26978008,
+      "volume": 28065434,
       "market_date_us": "12/03"
     },
     "INTC": {
@@ -157,17 +157,17 @@
       "price": 63.06,
       "prev": 60.5,
       "chg_pct": 4.23,
-      "volume": 98790610,
+      "volume": 100480231,
       "market_date_us": "12/03"
     },
     "TSM": {
       "symbol": "TSM",
       "name": "TSMC",
       "kind": "stock",
-      "price": 375.74,
+      "price": 376.05,
       "prev": 370.61,
-      "chg_pct": 1.38,
-      "volume": 8469343,
+      "chg_pct": 1.47,
+      "volume": 9544667,
       "market_date_us": "12/03"
     },
     "AAPL": {
@@ -177,7 +177,7 @@
       "price": 346.85,
       "prev": 350.95,
       "chg_pct": -1.17,
-      "volume": 31213482,
+      "volume": 33063171,
       "market_date_us": "12/03"
     },
     "MSFT": {
@@ -187,7 +187,7 @@
       "price": 467.11,
       "prev": 476.54,
       "chg_pct": -1.98,
-      "volume": 18796814,
+      "volume": 20273463,
       "market_date_us": "12/03"
     },
     "TSLA": {
@@ -197,7 +197,7 @@
       "price": 424.76,
       "prev": 424.59,
       "chg_pct": 0.04,
-      "volume": 22747468,
+      "volume": 24072209,
       "market_date_us": "12/03"
     },
     "AMZN": {
@@ -207,7 +207,7 @@
       "price": 258.78,
       "prev": 262.47,
       "chg_pct": -1.41,
-      "volume": 33517308,
+      "volume": 34560670,
       "market_date_us": "12/03"
     },
     "GOOGL": {
@@ -217,7 +217,7 @@
       "price": 291.71,
       "prev": 291.63,
       "chg_pct": 0.03,
-      "volume": 21317155,
+      "volume": 27535654,
       "market_date_us": "12/03"
     },
     "META": {
@@ -227,60 +227,105 @@
       "price": 627.51,
       "prev": 646.3,
       "chg_pct": -2.91,
-      "volume": 9677460,
+      "volume": 10399298,
       "market_date_us": "12/03"
     },
     "005930.KS": {
       "symbol": "005930.KS",
       "name": "삼성전자(KRX, 전일 종가)",
       "kind": "kr_actual",
-      "price": 201000.0,
-      "prev": 195500.0,
-      "chg_pct": 2.81,
-      "volume": 0,
-      "market_date_us": "12/03"
+      "price": 188800.0,
+      "prev": 188800.0,
+      "chg_pct": 0.0,
+      "volume": 27435516,
+      "market_date_us": "12/04"
     },
     "000660.KS": {
       "symbol": "000660.KS",
       "name": "SK하이닉스(KRX, 전일 종가)",
       "kind": "kr_actual",
-      "price": 1337000.0,
-      "prev": 1291000.0,
-      "chg_pct": 3.56,
-      "volume": 0,
-      "market_date_us": "12/03"
+      "price": 1253000.0,
+      "prev": 1253000.0,
+      "chg_pct": 0.0,
+      "volume": 5883476,
+      "market_date_us": "12/04"
     }
   },
   "news": [
     {
-      "title": "Stock Market Sell-Off: 1 Unstoppable S&P 500 Stock Down 60% to Buy Before the End of 2026",
-      "summary": "Axon's software customers keep spending more, and its move into drones is a bet on a market it already serves. After the sell-off, the stock's valuation finally asks less of it.",
-      "link": "https://www.fool.com/investing/2026/12/03/stock-market-sell-off-1-unstoppable-s-and-p-500-stock-down-60-to-buy-before-the-end-of-2026/?.tsrc=rss"
+      "title": "Warren Buffett Made His First Investment in 1942 While 'Bad News Arrived Daily.' He Says $114.75 in an S&P 500 Index Fund Would Have Grown to $606,811.",
+      "summary": "His wisdom that works so well today actually worked just as well several decades ago too, with the results to prove it.",
+      "link": "https://www.fool.com/investing/2026/12/04/warren-buffett-made-his-first-investment-in-1942-while-bad-news-arrived-daily-he-says-11475-in-an-sp-500-index-fund-would-have-grown-to-606811/?.tsrc=rss"
     },
     {
-      "title": "A Few Tech Stocks Are Winning in the Encryption Warning Aftermath",
-      "summary": "It's a stock picker's market and investors are on the hunt for winners after U.S. government warnings about encryption risks.",
-      "link": "https://finance.yahoo.com/m/b0fe184e-ce39-3578-80fb-5f33532c96af/a-few-tech-stocks-are-winning.html?.tsrc=rss"
+      "title": "Asian stocks slide as OpenAI revenue shortfall rekindles AI spending fears",
+      "summary": "Investing.com -- Most Asian stocks fell on Friday as fresh concerns over the profitability of artificial-intelligence investments triggered renewed selling in technology shares, while a reported revenue shortfall at OpenAI undermined confidence in the broader AI trade.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/asian-stocks-slide-openai-revenue-044647159.html?.tsrc=rss"
     },
     {
-      "title": "Why Netskope Stock Is Rocketing Higher Today",
-      "summary": "It's not only this cybersecurity specialist's reporting of strong financial results that's driving investors to load up on shares.",
-      "link": "https://www.fool.com/investing/2026/12/03/why-netskope-stock-is-rocketing-higher-today/?.tsrc=rss"
+      "title": "Sterling today: Pound at 19-month low as risk-off lifts dollar, U.S. payrolls loom",
+      "summary": "Investing.com -- Sterling traded lower on Friday while the euro also slipped, as a global risk-off wave and a firm dollar ahead of U.S. jobs data weighed on majors.",
+      "link": "https://finance.yahoo.com/markets/currencies/articles/sterling-today-pound-19-month-100809265.html?.tsrc=rss"
     },
     {
-      "title": "4 High-Yield Dividend Stocks Wall Street Gave Up On That Kept Raising Their Payouts",
-      "summary": "McCormick, Hormel, A.O. Smith, and T. Rowe Price all trail the market, and all keep raising their dividends. Only some of those payouts signal a real comeback, while the rest could be quietly luring retirees into a trap.",
-      "link": "https://247wallst.com/investing/2026/12/03/4-high-yield-dividend-stocks-wall-street-gave-up-on-that-kept-raising-their-payouts/?.tsrc=rss"
+      "title": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
+      "summary": "Fears over artificial intelligence flared following an OpenAI (OPAI.PVT) report, while investors awaited November jobs data.",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html?.tsrc=rss"
     },
     {
-      "title": "Buffett death marks end of singular figure in US capitalism",
-      "summary": "The death of Warren Buffett this week marks the passing of a singular figure in American capitalism, one who shunned speculative bets while championing a buy-and-hold investment strategy.\"Oftentimes I'm tempted to invest in individual stocks, but Warren Buffett is someone who encourages people to be patient,\" Pastang Jamlang, 36, said near the New York Stock Exchange earlier this week.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/buffett-death-marks-end-singular-195348559.html?.tsrc=rss"
+      "title": "Schwab's Dividend ETF Is Up About 30% in 2026. History Says What Followed Its Other Best Years.",
+      "summary": "Its three past 20%-plus years each led to a much smaller one, and this year's run doesn't look like any of them.",
+      "link": "https://www.fool.com/investing/2026/12/04/schwab-s-dividend-etf-is-up-about-30-in-2026-history-says-what-followed-its-other-best-years/?.tsrc=rss"
     },
     {
-      "title": "Nvidia hearing: The most striking things we heard in Jensen Huang's congressional testimony today",
-      "summary": "Nvidia CEO Jensen Huang saw 'no red flags' with Megaspeed. Senators weren't buying it.",
-      "link": "https://finance.yahoo.com/technology/ai/article/nvidia-hearing-the-most-striking-things-we-heard-in-jensen-huangs-congressional-testimony-today-205344790.html?.tsrc=rss"
+      "title": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
+      "summary": "Tech futures tumble as OpenAI news hits AI stocks after Anthropic and cybersecurity stocks soared. The jobs report looms.",
+      "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss"
+    },
+    {
+      "title": "President Trump's Investment Team Buys 2 Ultra-Popular Artificial Intelligence (AI) Stocks",
+      "summary": "President Trump’s investment team bought shares of Nvidia and Micron in September.",
+      "link": "https://www.fool.com/investing/2026/12/04/president-trump-team-buys-2-popular-ai-stocks/?.tsrc=rss"
+    },
+    {
+      "title": "If I Were in My 30s, I'd Buy This 1 ETF Warren Buffett Recommended and Hold It for 30 Years",
+      "summary": "Heed Warren Buffett’s wisdom and consider making the Vanguard S&P 500 ETF a cornerstone in your portfolio.",
+      "link": "https://www.fool.com/investing/2026/12/04/if-i-were-in-my-30s-id-buy-this-1-etf-warren-buffett-recommended-and-hold-it-for-30-years/?.tsrc=rss"
+    },
+    {
+      "title": "Robert Kiyosaki Says ‘Nvidia Is the First AI Major to Fall’ as He Warns a Crash Worse Than 1929 Has Begun",
+      "summary": "Robert Kiyosaki says the crash from his book Rich Dad's Prophecy has begun. In the real 1929 crash, $500,000 in the Dow fell to about $54,070 by 1932, and the Dow took until 1954 to get back to its peak.",
+      "link": "https://247wallst.com/investing/2026/12/04/robert-kiyosaki-says-nvidia-is-the-first-ai-major-to-fall-as-he-warns-a-crash-worse-than-1929-has-begun/?.tsrc=rss"
+    },
+    {
+      "title": "Nvidia Stock Drops. It’s More Than Just Huang’s Bruising Trip to Congress.",
+      "summary": "Nvidia stock was falling after CEO Jensen Huang was criticized by Senate members. But it has more to do with the wider AI trade.",
+      "link": "https://finance.yahoo.com/m/f0363f37-a907-3488-80bd-cb1c375d4eb1/nvidia-stock-drops.-it%E2%80%99s-more.html?.tsrc=rss"
+    },
+    {
+      "title": "Asked to Buy the Bitcoin Dip, Elon Musk Calls BTC ‘Extremely Good Engineered Scarcity’",
+      "summary": "The Tesla CEO guessed Bitcoin’s long-term future is good but stopped short of advising anyone to buy, as bitcoin fell roughly 10% amid quantum-computing fears.",
+      "link": "https://unchainedcrypto.com/asked-to-buy-the-bitcoin-dip-elon-musk-calls-btc-extremely-good-engineered-scarcity/?.tsrc=rss"
+    },
+    {
+      "title": "Zacks Investment Ideas feature highlights: Bloom Energy, Tesla and SpaceX",
+      "summary": "BE's 4.3 GW SpaceX deal highlights its fuel-cell technology as AI data centers seek reliable on-site power amid growing grid bottlenecks.",
+      "link": "https://finance.yahoo.com/energy/articles/zacks-investment-ideas-feature-highlights-061400694.html?.tsrc=rss"
+    },
+    {
+      "title": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
+      "summary": "Rocket Lab has 16 Neutron flights booked before its debut. Deutsche Bank sees a launch opportunity for RKLB and FLY as SpaceX shifts to Starship.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/spacex-week-nvidia-orbital-computer-tesla-merger-talks-rklb-fly-asts-leave-it-in-dust/cN54ZeMR9re?.tsrc=rss"
+    },
+    {
+      "title": "SpaceX is at the center of Wall Street's wildest deal talk",
+      "summary": "A powerful family voice is pushing for a move SpaceX insiders say could decide the AI race.",
+      "link": "https://www.thestreet.com/investing/stocks/spacex-is-at-the-center-of-wall-streets-wildest-deal-talk?.tsrc=rss"
+    },
+    {
+      "title": "Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a Few’ Cybercabs in December: Crypto Punters Aren’t Convinced",
+      "summary": "Elon Musk took a dig at tech YouTuber Marques Brownlee’s head-shaving bet on Thursday as the Tesla Inc. (NASDAQ:TSLA) CEO confirmed selling “a few” Cybercabs in December. ‘I Hate Losing Bets’ Musk alluded to the bet at Tesla’s annual shareholder...",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63861194/elon-musk-cybercab-marques-brownlee-deliveries-head-shaving-bet?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
     },
     {
       "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
@@ -288,44 +333,9 @@
       "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html?.tsrc=rss"
     },
     {
-      "title": "Sector Update: Tech Stocks Rise Late Afternoon",
-      "summary": "Tech stocks were higher late Thursday afternoon, with the State Street Technology Select Sector SPDR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-rise-afternoon-205346436.html?.tsrc=rss"
-    },
-    {
-      "title": "Update: US Equity Indexes Mixed Amid Huang's Senate Hearing; Bitcoin Sinks Amid Cryptography Warning",
-      "summary": "(Updates with index/price moves from the first paragraph.) US equity indexes traded mixed as inve",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-amid-205257406.html?.tsrc=rss"
-    },
-    {
-      "title": "Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA",
-      "summary": "Rockwell Automation, Inc. (NYSE: ROK), the world's largest company dedicated to industrial automation and digital transformation, today announced a new integration with NVIDIA showing how manufacturers can use artificial intelligence (AI) agents to support industrial automation while keeping sensitive plant data and proprietary code on site.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/rockwell-automation-demonstrates-secure-fully-205100927.html?.tsrc=rss"
-    },
-    {
-      "title": "Tesla Is Ripping Up Service Centers To Make Way For The Cybercab: Report",
-      "summary": "Tesla is converting parking areas at customer service centers in Austin, Dallas, Orlando, and Fort Lauderdale into Superchargers reserved for the two-door Cybercab and self-driving Model Y robotaxis, The Wall Street Journal reported.",
-      "link": "https://stocktwits.com/news-articles/markets/equity/tesla-is-ripping-up-service-centers-to-make-way-for-the-cybercab-report/cN5dbZNR9An?.tsrc=rss"
-    },
-    {
-      "title": "RTX Stock And Other Defense Names With Backlog Strength After The Tesla SpaceX Merger Talk",
-      "summary": "A potential Tesla and SpaceX megamerger valued around a combined $3.6t is not just headline drama; it puts the entire defense and space complex under a fresh spotlight. Capital could shuffle quickly as investors reassess who benefits if a single giant plugs robotics, launch, satellites, and AI into one platform. This article walks through three stocks exposed to that story and why they may deserve",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/rtx-stock-other-defense-names-201403315.html?.tsrc=rss"
-    },
-    {
-      "title": "Tesla and SpaceX Reportedly Aim to Announce Historic Merger Before Christmas. The Stocks Are Behaving Differently.",
-      "summary": "The potential stock deal would unite Elon Musk's electric-vehicle, space, satellite-internet, robotics and artificial-intelligence businesses under one corporate structure.",
-      "link": "https://www.ibtimes.com/tesla-spacex-historic-merger-negotiations-3810493?.tsrc=rss"
-    },
-    {
-      "title": "How Many SpaceX Shares Could Tesla Investors Get in a Merger?",
-      "summary": "An all-stock deal pays you in shares whose price changes every day. A closer look at the ratio shows why that matters before you buy.",
-      "link": "https://www.fool.com/investing/2026/12/03/how-many-spacex-shares-could-tesla-investors-get-in-a-merger/?.tsrc=rss"
-    },
-    {
-      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-      "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
-      "link": "https://finance.yahoo.com/technology/articles/tesla-revamping-centers-cybercab-existing-190241174.html?.tsrc=rss"
+      "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+      "summary": "OpenAI has reportedly struggled to increase its revenue in part due to the lackluster debut of its latest model, GPT-6.2, The Wall Street Journal reported.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-open-ai-trails-internal-sales-target/cN54V1bR9rW?.tsrc=rss"
     },
     {
       "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
@@ -343,41 +353,31 @@
       "link": "https://www.tikr.com/blog/amd-jumps-8-on-waymo-deal-its-robotaxi-chips-live-in-a-1-1-billion-segment?ref=yahoofinance&tlnk=yf-261203-vhmxpww9&.tsrc=rss"
     },
     {
-      "title": "Advanced Micro (AMD) Down 6.4% Since Last Earnings Report: Can It Rebound?",
-      "summary": "Advanced Micro (AMD) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-amd-down-6-153007249.html?.tsrc=rss"
+      "title": "Nasdaq futures drop 2.2% as OpenAI reportedly struggles to meet revenue targets: Live updates - CNBC",
+      "summary": "Nasdaq futures drop 2.2% as OpenAI reportedly struggles to meet revenue targets: Live updates CNBC",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFbDlLX1dkMmdLMVhtUkpPNHlRQUdhNi1COF9CZU1EMXo5X2RJQ2Y2Z0Vtbm1GM0FBNFo2VmtGcm1lSXFvT3ZLT1V3TjVvdmtidUdoREktMWhRUnBqNVN0NVJFQUljUmZiNGdrUC1jWVN2bkpQcWY00gF8QVVfeXFMT3RMbzFIMEJJUFR1eko2eDNIeGpXanpsSTNHbll1YVBGUnpMTkU5aUxkY1pBdV9GY2xDclVPTUwzaXJWZlFzRXUzR3RWQzdTTXJEWS1JdEhaX29iSFhmelhla2Q1alotcDlBYldROGlqWGdrdXFvaTJ0RU1TQw?oc=5"
     },
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq waver as crypto plunges amid encryption fears, Nvidia CEO Jensen Huang faces Senate hearing - Yahoo Finance",
-      "summary": "Stock market today: Dow, S&P 500, Nasdaq waver as crypto plunges amid encryption fears, Nvidia CEO Jensen Huang faces Senate hearing Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN3ZqMVNoRkdNT2xVeC1UQmRMMEgySEZUYnF5S3h0UkpLY0dGZF9GbFY5T3ZXV0tkSl9ILWJoVHpnLTZYR2xWNVVkOWRJb1pKYTgwOGREYV9scWVDc18tY0RLUUR3M2drbEwxR1BnMmV1bUhvakR5MHBVTW5yY0V0VjM4TnI2d0pxOFo2a1lFbXg0MHpxMVZJMy1vLXpTa0RaMmJzY2lPOTBmdHg2SE1KR1N6bE1zVU11ZUQybnpKd09aYU1Ga05r?oc=5"
+      "title": "Stocks Slump on AI Revenue Concerns, Bonds Rise: Markets Wrap - Bloomberg.com",
+      "summary": "Stocks Slump on AI Revenue Concerns, Bonds Rise: Markets Wrap Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5"
     },
     {
-      "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates - CNBC",
-      "summary": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates CNBC",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck - Yahoo Finance",
+      "summary": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMnE4UkVNYnJUb2NiT1c1VnI3NGduVk9QeHk1U2RlempuYzhlMFNCOWJqOEhKeGFObmNHSEdLTHdqN1gzZENmZzB2QXVFRzBaVC1YVWR0Z1EtOHMyR0JsaURvWTlCYWRVRVpkNXU1dkZaTTRfbzVObzlzcFhKZF9qRWpETHpYWHVRRFRMajdGNUlpd0ZIR2hNSkRwNWZaQl9VRW1lLVE3eXE4S0wzakQtYlU5Tm1UaWtjVnpBRQ?oc=5"
+    },
+    {
+      "title": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares - CNBC",
+      "summary": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares CNBC",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94M1U2bG1TcHVwRmV0YTJJRFloN0ZoQmtoQ3VDenpteU5ERDBfS0NEZmZ1UmlxTVJoOVVfWW5KQ1NiSmpvWm1pM2FlcC0wQmlBY1lSYkF3TGt6YWhrSHBBZWlKdHBtQ2FsT0VlSDB5V1VZNk1JZVZr0gF8QVVfeXFMUDRTVWhyMk16czNibnNSdjVQcjNvUDBtZHZWZURCVVpJSnY4b2tyZ0g1My16dTlkUXlBakFZdTBqdmE5dkhjNGJ3LVZvVzJZTTY4OE5lcXpLME9Da2ZtbUZ0NG1LSExMbHBCeWN5ekgtU1g1VGZRRFpvOXpsTA?oc=5"
     },
     {
-      "title": "Stocks Churn on Bitcoin Rout as Nvidia Whipsaws: Markets Wrap - Bloomberg.com",
-      "summary": "Stocks Churn on Bitcoin Rout as Nvidia Whipsaws: Markets Wrap Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGVtZDNhX2dKb01pcmpEOGhoalg5aUoyNGZBZDZDQUlFb3ZxdDhHS3lKc1RRNERtbS1qTjNvdEI0TnlwRFhmdHlHZUZXcGtBWDdtQ3dWbldQSHJUMVV5bWc5bnNWWkxDNmp4MXNYa1d6Q1VBNFdtNzVhREtGNW9zUXViWHNTb090eWRqWmN2MTJJRnFkQXc?oc=5"
-    },
-    {
-      "title": "Dow posts longest win streak since May 2025; Nasdaq slips as tech sector falters: Live updates - CNBC",
-      "summary": "Dow posts longest win streak since May 2025; Nasdaq slips as tech sector falters: Live updates CNBCStock market today: Nasdaq breaks three-day rally as Nvidia shares sink Yahoo FinanceUS Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jUEN4d1JkYmZxVlBxVVJPSUczd1lsNVd3eThwMGxyVE5NTVd5Zl9wMUQ1Q3ZBR0h0N2wtX0txUm4wMWlhS3Z5NkpUY3ZqVk5pTWU3bnpQMV84M0RlNGFkMk5QWUl4ZkdKOEFKVHcyR2ZFUGR1OXlN0gF8QVVfeXFMT05yVEpJVzh1Vm10OVRiVURxYWJqWTdtdmJ2azQ4Q1RZQm9EakM3X3dxTWZlNUdDNDZvWmlqTVdxTktna3RXNEUzdGdDbk1RZzhHaXRYUDg3Z18tZTV1SFJJQ3FZZW1ZQ1hfSWV4eGJucUlQYy1TbUY0Rm0xSQ?oc=5"
-    },
-    {
-      "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Trade Mixed as Trump Hails ‘Most Significant Bipartisan - Benzinga",
-      "summary": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Trade Mixed as Trump Hails ‘Most Significant Bipartisan Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPeThyZzJiV1k3U2UweG5fZElzY0JDNkVxc2gtbU50bHBkdHFUZUd2azZ4ZnJObW9XdURsWnZQMF81azdfVVVxWlR1cnRiU3J5ODM0d2FlSnNmMDlTaWdmV09VVmx4aU1CaWJsczFXcDlRX3A2MFd1eE4wSWhOdTBWbUpzV0hPMUFLNC12NUoyR1N5aFpSVThra2VNUkNFSERMVW9GdzMyQ2xTSFNpQnRwQ05xSEFQX005dU9GMWxJbGVNaFpFc0NtZmhmTlpBbk1McjVMYy1MU3g4cXMyc2g0U0d5b2w0YmdJMG5VMkVEb2VTWVJRY2hQQXRtX0g4QnkzYzVIamdqWTg2d1lqcldaRjJWWThaejBGM3JqcEFmVV9pMjB2YnFCSEtUZVJXajh4bjl3amV3UmJjdWVk?oc=5"
-    },
-    {
-      "title": "Wall Street ends mixed; Nvidia weighs on Nasdaq - Reuters",
-      "summary": "Wall Street ends mixed; Nvidia weighs on Nasdaq Reuters",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVBkREQyVjMwa0N1eVlydkVsQ0Vla3lYYjRoMWs2UWluQWsxTWhya2ZteVEyRFNRbVBfQUthbE50ekJsa3dHNUR4VVJ2ZERnX3QtRFljTERIOVkyMUk2TS1PN1dBS3gxTUptYzB4WmVXVGRMVGJxdldDMEt4WWdVTjB1MWpCTkdlSmtZZDhXc0dOWmRw?oc=5"
+      "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus - Yahoo Finance",
+      "summary": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZk1wNnBUOE1YU1haS1ptNkt1ZUtLbTFEalI3UVhwOUt0U0Q2VE13dlVBOGZ5TWl3VW5TWDJkYWVmTjc3QWI5V2s1UkM5OE9qeHRZblNfRUFEbkU2OTRzZlNnSnlQMUU1dDN0eG5Rbnd0UnRjOWFEbEpwVmo2N285YmpjaDNHUy1TZWl4aW1iTnMzN0FQV3VTVUdMS0xXbDZmSUQwSElhVlJITEIxRU4yS1NWMTVkdGtJcS1veXJYNWt2NGNQNVdHYjIxS2dvMnpJcVQ2LWNBRGlCTmFwckhHRmpiTDAxY2M?oc=5"
     }
   ],
   "us_date": "12/03",
-  "generated_at": "2026-12-04T06:02:16.791309+09:00"
+  "generated_at": "2026-12-04T19:42:12.484319+09:00"
 }
