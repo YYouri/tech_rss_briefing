@@ -1,12 +1,5 @@
 [
   {
-    "topic": "On-Device AI",
-    "title": "On-Device AI 폰 안의 새로운 시대",
-    "url": "",
-    "tags": "On-Device AI, AI inference chip, Edge AI, Data Privacy, Smartphone AI, KPC정보관리기술사",
-    "date": "2026-11-04T01:17:08.517482"
-  },
-  {
     "topic": "Advanced Packaging",
     "title": "첨단 패키징, AI 반도체 판도 바꾸다",
     "url": "",
@@ -75,5 +68,12 @@
     "url": "",
     "tags": "Quantum Computing, 양자컴퓨팅, 양자보안, Post-Quantum Cryptography, Enterprise IT, KPC정보관리기술사",
     "date": "2026-12-01T09:41:42.948071"
+  },
+  {
+    "topic": "On-Device AI",
+    "title": "On-Device AI, 클라우드 없는 AI 시대",
+    "url": "",
+    "tags": "온디바이스AI, On-Device AI, Edge AI, 엣지AI, 모바일AI, KPC정보관리기술사",
+    "date": "2026-12-04T10:33:45.626087"
   }
 ]
