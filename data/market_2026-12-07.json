@@ -1,0 +1,343 @@
+{
+  "quotes": {
+    "^IXIC": {
+      "symbol": "^IXIC",
+      "name": "나스닥",
+      "kind": "index",
+      "price": 24186.78,
+      "prev": 24773.02,
+      "chg_pct": -2.37,
+      "volume": 7696230000,
+      "market_date_us": "12/04"
+    },
+    "^GSPC": {
+      "symbol": "^GSPC",
+      "name": "S&P500",
+      "kind": "index",
+      "price": 7297.07,
+      "prev": 7405.98,
+      "chg_pct": -1.47,
+      "volume": 3153024000,
+      "market_date_us": "12/04"
+    },
+    "^DJI": {
+      "symbol": "^DJI",
+      "name": "다우존스",
+      "kind": "index",
+      "price": 50760.79,
+      "prev": 51156.87,
+      "chg_pct": -0.77,
+      "volume": 639694443,
+      "market_date_us": "12/04"
+    },
+    "^VIX": {
+      "symbol": "^VIX",
+      "name": "VIX",
+      "kind": "index",
+      "price": 21.67,
+      "prev": 18.46,
+      "chg_pct": 17.39,
+      "volume": 0,
+      "market_date_us": "12/04"
+    },
+    "^SOX": {
+      "symbol": "^SOX",
+      "name": "필라델피아반도체지수",
+      "kind": "index",
+      "price": 9362.48,
+      "prev": 10002.29,
+      "chg_pct": -6.4,
+      "volume": 0,
+      "market_date_us": "12/04"
+    },
+    "DX-Y.NYB": {
+      "symbol": "DX-Y.NYB",
+      "name": "달러인덱스",
+      "kind": "macro",
+      "price": 105.04,
+      "prev": 104.9,
+      "chg_pct": 0.13,
+      "volume": 0,
+      "market_date_us": "12/06"
+    },
+    "CL=F": {
+      "symbol": "CL=F",
+      "name": "WTI유가",
+      "kind": "macro",
+      "price": 84.18,
+      "prev": 83.15,
+      "chg_pct": 1.24,
+      "volume": 11515,
+      "market_date_us": "12/06"
+    },
+    "GC=F": {
+      "symbol": "GC=F",
+      "name": "금선물",
+      "kind": "macro",
+      "price": 3793.4,
+      "prev": 3783.3,
+      "chg_pct": 0.27,
+      "volume": 26182,
+      "market_date_us": "12/06"
+    },
+    "USDKRW=X": {
+      "symbol": "USDKRW=X",
+      "name": "원달러환율",
+      "kind": "macro",
+      "price": 1316.17,
+      "prev": 1316.39,
+      "chg_pct": -0.02,
+      "volume": 0,
+      "market_date_us": "12/06"
+    },
+    "QQQ": {
+      "symbol": "QQQ",
+      "name": "나스닥100 ETF",
+      "kind": "etf",
+      "price": 654.41,
+      "prev": 672.16,
+      "chg_pct": -2.64,
+      "volume": 53360591,
+      "market_date_us": "12/04"
+    },
+    "SOXX": {
+      "symbol": "SOXX",
+      "name": "반도체 ETF",
+      "kind": "etf",
+      "price": 137.6,
+      "prev": 147.3,
+      "chg_pct": -6.59,
+      "volume": 46282970,
+      "market_date_us": "12/04"
+    },
+    "XLF": {
+      "symbol": "XLF",
+      "name": "금융 ETF",
+      "kind": "etf",
+      "price": 56.45,
+      "prev": 56.6,
+      "chg_pct": -0.27,
+      "volume": 35158353,
+      "market_date_us": "12/04"
+    },
+    "EWY": {
+      "symbol": "EWY",
+      "name": "한국 ETF(EWY)",
+      "kind": "kr_proxy",
+      "price": 148.08,
+      "prev": 155.19,
+      "chg_pct": -4.58,
+      "volume": 17242053,
+      "market_date_us": "12/04"
+    },
+    "NVDA": {
+      "symbol": "NVDA",
+      "name": "엔비디아",
+      "kind": "stock",
+      "price": 138.81,
+      "prev": 150.57,
+      "chg_pct": -7.81,
+      "volume": 345830899,
+      "market_date_us": "12/04"
+    },
+    "AMD": {
+      "symbol": "AMD",
+      "name": "AMD",
+      "kind": "stock",
+      "price": 451.14,
+      "prev": 490.43,
+      "chg_pct": -8.01,
+      "volume": 34688852,
+      "market_date_us": "12/04"
+    },
+    "INTC": {
+      "symbol": "INTC",
+      "name": "인텔",
+      "kind": "stock",
+      "price": 58.51,
+      "prev": 63.06,
+      "chg_pct": -7.22,
+      "volume": 110337105,
+      "market_date_us": "12/04"
+    },
+    "TSM": {
+      "symbol": "TSM",
+      "name": "TSMC",
+      "kind": "stock",
+      "price": 358.41,
+      "prev": 376.05,
+      "chg_pct": -4.69,
+      "volume": 13765822,
+      "market_date_us": "12/04"
+    },
+    "AAPL": {
+      "symbol": "AAPL",
+      "name": "애플",
+      "kind": "stock",
+      "price": 345.87,
+      "prev": 346.85,
+      "chg_pct": -0.28,
+      "volume": 34402411,
+      "market_date_us": "12/04"
+    },
+    "MSFT": {
+      "symbol": "MSFT",
+      "name": "마이크로소프트",
+      "kind": "stock",
+      "price": 450.0,
+      "prev": 467.11,
+      "chg_pct": -3.66,
+      "volume": 28213238,
+      "market_date_us": "12/04"
+    },
+    "TSLA": {
+      "symbol": "TSLA",
+      "name": "테슬라",
+      "kind": "stock",
+      "price": 410.65,
+      "prev": 424.76,
+      "chg_pct": -3.32,
+      "volume": 31365757,
+      "market_date_us": "12/04"
+    },
+    "AMZN": {
+      "symbol": "AMZN",
+      "name": "아마존",
+      "kind": "stock",
+      "price": 254.52,
+      "prev": 258.78,
+      "chg_pct": -1.65,
+      "volume": 37754870,
+      "market_date_us": "12/04"
+    },
+    "GOOGL": {
+      "symbol": "GOOGL",
+      "name": "알파벳",
+      "kind": "stock",
+      "price": 285.39,
+      "prev": 291.71,
+      "chg_pct": -2.17,
+      "volume": 28817062,
+      "market_date_us": "12/04"
+    },
+    "META": {
+      "symbol": "META",
+      "name": "메타",
+      "kind": "stock",
+      "price": 625.7,
+      "prev": 627.51,
+      "chg_pct": -0.29,
+      "volume": 13634138,
+      "market_date_us": "12/04"
+    },
+    "005930.KS": {
+      "symbol": "005930.KS",
+      "name": "삼성전자(KRX, 전일 종가)",
+      "kind": "kr_actual",
+      "price": 188200.0,
+      "prev": 188800.0,
+      "chg_pct": -0.32,
+      "volume": 8129946,
+      "market_date_us": "12/06"
+    },
+    "000660.KS": {
+      "symbol": "000660.KS",
+      "name": "SK하이닉스(KRX, 전일 종가)",
+      "kind": "kr_actual",
+      "price": 1241000.0,
+      "prev": 1253000.0,
+      "chg_pct": -0.96,
+      "volume": 1627407,
+      "market_date_us": "12/06"
+    }
+  },
+  "news": [
+    {
+      "title": "Dow Jones Futures Fall As 23-Hour Stock Market Trading Begins; Nvidia In Focus",
+      "summary": "Futures fell with 23-hour stock market trading about to start. Nvidia remains in focus after missing a 10-Q filing deadline.",
+      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss"
+    },
+    {
+      "title": "Despite Recent Turmoil, the S&P 500 Is Still on Track for an \"Average\" Return in 2026. Here's Why That Matters.",
+      "summary": "Even average S&P 500 returns can make investors rich.",
+      "link": "https://www.fool.com/investing/2026/12/06/despite-recent-turmoil-the-s-and-p-500-is-still-on-track-for-an-average-return-in-2026-here-s-why-that-matters/?.tsrc=rss"
+    },
+    {
+      "title": "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329",
+      "summary": "Key Takeaways$1,000 put into AMD on Dec. 2, 2016 was worth $52,889 at the Nov.",
+      "link": "https://www.tikr.com/blog/1000-in-amd-10-years-ago-is-worth-52889-today-1000-in-the-sp-500-just-3329?ref=yahoofinance&tlnk=yf-261206-c3x2vcvm&.tsrc=rss"
+    },
+    {
+      "title": "U.S. stock index futures fall as markets weigh rate hike risks, Nvidia relief",
+      "summary": "Investing.com-- U.S. stock index futures turned lower on Sunday evening as markets grappled with a deepening probe into Nvidia and growing caution over an upcoming interest rate hike by the Federal Reserve.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html?.tsrc=rss"
+    },
+    {
+      "title": "Think You Can Beat the S&P 500? 'Big Short' Investor Steve Eisman Says 'You're Probably Wrong'",
+      "summary": "Quick Read Steve Eisman says nine out of 10 professional investors fail to outperform the S&P 500 over time, despite dedicating their careers to trying. Eisman estimates that even his own stock-picking performance averages out to roughly the same returns...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/think-beat-p-500-big-000007109.html?.tsrc=rss"
+    },
+    {
+      "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+      "summary": "The week's developments shed light on AI’s gaming influence in financial markets and space infrastructure to cybersecurity, creating fresh catalysts for investor attention.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9?.tsrc=rss"
+    },
+    {
+      "title": "The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks",
+      "summary": "Two of these funds own none of the S&P 500's 10 biggest stocks.",
+      "link": "https://www.fool.com/investing/2026/12/06/the-best-3-etfs-to-buy-for-2027-that-don-t-lean-on-ai-stocks/?.tsrc=rss"
+    },
+    {
+      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+      "summary": "The Taiex Index tumbled Monday after Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with the US law.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html?.tsrc=rss"
+    },
+    {
+      "title": "‘90% safety company’: Flying car CEO touts $1B in pre-orders and weighs in on Tesla’s Roadster",
+      "summary": "Alef Aeronautics CEO Jim Dukhovny says his startup is a '90% safety company' and warns Tesla still faces years of testing after its hovering Roadster showcase.",
+      "link": "https://www.foxbusiness.com/technology/90-safety-company-flying-car-ceo-touts-1b-pre-orders-weighs-teslas-roadster?.tsrc=rss"
+    },
+    {
+      "title": "Could Tesla’s robotaxis become a multibillion-dollar cash machine?",
+      "summary": "Investing.com - Tesla’s robotaxi rollout could recover vehicle costs in as little as five to nine months and generate billions in annual free cash flow to fund its broader artificial intelligence ambitions as a potential merger with SpaceX grows increasingly likely, Oppenheimer said in a research note.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/could-tesla-robotaxis-become-multibillion-203638038.html?.tsrc=rss"
+    },
+    {
+      "title": "Tesla Owners Have a New Holiday Deal to Consider—From SpaceX",
+      "summary": "SpaceX is offering discounted Starlink hardware and a free month of unlimited roaming to Tesla owners. The offer expires on Dec. 31.",
+      "link": "https://finance.yahoo.com/m/aa4f809f-faac-3ad8-b6a2-40dced3c2dcd/tesla-owners-have-a-new.html?.tsrc=rss"
+    },
+    {
+      "title": "At 67, He’ll Buy One of Tesla’s First Cybercabs and Let It Run Rides While He Golfs. The $40,000 It Nets Him Will Cost $5,652 in Social Security and Medicare Tax, Though He Already Collects His Check",
+      "summary": "A retiree already collecting Social Security thinks a driverless Cybercab can earn money while he golfs, but the IRS still wants its cut. The surprise is what that tax might do to his monthly check, for better and worse.",
+      "link": "https://247wallst.com/personal-finance/social-security/2026/12/06/at-67-hell-buy-one-of-teslas-first-cybercabs-and-let-it-run-rides-while-he-golfs-the-40000-it-nets-him-will-cost-5652-in-social-security-and-medicare-tax-though-he-already-collects-his-chec/?.tsrc=rss"
+    },
+    {
+      "title": "Jensen Huang Says ‘Physical AI Has Arrived.’ These Are the Top 10 Robotics and Physical AI Stocks Already Making Money From It.",
+      "summary": "Physical AI takes artificial intelligence from your screen into machines. As we get closer to seeing Physical AI in action, here are 10 stocks you should look at.",
+      "link": "https://www.barchart.com/story/news/9162016/jensen-huang-says-physical-ai-has-arrived-these-are-the-top-10-robotics-and-physical-ai-stocks-already-making-money-from-it?.tsrc=rss"
+    },
+    {
+      "title": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today",
+      "summary": "Nvidia looks too cheap at current levels.",
+      "link": "https://www.fool.com/investing/2026/12/05/amd-and-nvidia-are-2-of-the-leading-ai-chip-companies-here-s-the-one-i-d-invest-in-today/?.tsrc=rss"
+    },
+    {
+      "title": "Advanced Micro Devices (AMD) Grapples With AI Demand Questions After A Major Customer Misses By 20%",
+      "summary": "Advanced Micro Devices (NasdaqGS:AMD) shares dropped after reports that OpenAI missed internal revenue targets by about 20% in recent months. The reported revenue shortfall has raised concerns about OpenAI's spending plans for AI infrastructure capacity tied to high-performance chips. Investors questioned demand assumptions for AMD's Instinct accelerators and Helios rack systems that were linked t",
+      "link": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-grapples-180852048.html?.tsrc=rss"
+    },
+    {
+      "title": "Core Scientific CEO speaks on tightening credit markets, AMD deal financing, CoreWeave credit risk",
+      "summary": "Core Scientific CEO Adam Sullivan expects increasingly restrictive credit markets to challenge AI data center developers in 2027, particularly those without investment-grade tenants or credit guarantees. Sullivan said standalone AI…",
+      "link": "https://blockspace.media/short/core-scientific-ceo-speaks-on-tightening-credit-markets-amd-deal-financing-coreweave-credit-risk/?.tsrc=rss"
+    },
+    {
+      "title": "OpenAI Is Reportedly 20% Behind Its Revenue Target. Here's the Stock With the Most to Lose.",
+      "summary": "One customer accounts for roughly 45% of this company's contracted backlog.",
+      "link": "https://www.fool.com/investing/2026/12/04/openai-is-reportedly-20-behind-its-revenue-target-here-s-the-stock-with-the-most-to-lose/?.tsrc=rss"
+    }
+  ],
+  "us_date": "12/04",
+  "generated_at": "2026-12-07T11:42:23.258126+09:00"
+}
