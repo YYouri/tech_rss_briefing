@@ -1,0 +1,383 @@
+{
+  "quotes": {
+    "^IXIC": {
+      "symbol": "^IXIC",
+      "name": "나스닥",
+      "kind": "index",
+      "price": 24026.1,
+      "prev": 23826.04,
+      "chg_pct": 0.84,
+      "volume": 7790792000,
+      "market_date_us": "12/08"
+    },
+    "^GSPC": {
+      "symbol": "^GSPC",
+      "name": "S&P500",
+      "kind": "index",
+      "price": 7257.08,
+      "prev": 7222.54,
+      "chg_pct": 0.48,
+      "volume": 3050025000,
+      "market_date_us": "12/08"
+    },
+    "^DJI": {
+      "symbol": "^DJI",
+      "name": "다우존스",
+      "kind": "index",
+      "price": 50738.8,
+      "prev": 50420.61,
+      "chg_pct": 0.63,
+      "volume": 539156618,
+      "market_date_us": "12/08"
+    },
+    "^VIX": {
+      "symbol": "^VIX",
+      "name": "VIX",
+      "kind": "index",
+      "price": 21.83,
+      "prev": 23.26,
+      "chg_pct": -6.15,
+      "volume": 0,
+      "market_date_us": "12/08"
+    },
+    "^SOX": {
+      "symbol": "^SOX",
+      "name": "필라델피아반도체지수",
+      "kind": "index",
+      "price": 8933.82,
+      "prev": 8991.85,
+      "chg_pct": -0.65,
+      "volume": 0,
+      "market_date_us": "12/08"
+    },
+    "DX-Y.NYB": {
+      "symbol": "DX-Y.NYB",
+      "name": "달러인덱스",
+      "kind": "macro",
+      "price": 104.77,
+      "prev": 104.74,
+      "chg_pct": 0.03,
+      "volume": 0,
+      "market_date_us": "12/09"
+    },
+    "CL=F": {
+      "symbol": "CL=F",
+      "name": "WTI유가",
+      "kind": "macro",
+      "price": 82.32,
+      "prev": 82.29,
+      "chg_pct": 0.04,
+      "volume": 10479,
+      "market_date_us": "12/09"
+    },
+    "GC=F": {
+      "symbol": "GC=F",
+      "name": "금선물",
+      "kind": "macro",
+      "price": 3784.0,
+      "prev": 3797.1,
+      "chg_pct": -0.35,
+      "volume": 30480,
+      "market_date_us": "12/09"
+    },
+    "USDKRW=X": {
+      "symbol": "USDKRW=X",
+      "name": "원달러환율",
+      "kind": "macro",
+      "price": 1318.96,
+      "prev": 1318.96,
+      "chg_pct": 0.0,
+      "volume": 0,
+      "market_date_us": "12/09"
+    },
+    "QQQ": {
+      "symbol": "QQQ",
+      "name": "나스닥100 ETF",
+      "kind": "etf",
+      "price": 649.73,
+      "prev": 644.16,
+      "chg_pct": 0.86,
+      "volume": 32382233,
+      "market_date_us": "12/08"
+    },
+    "SOXX": {
+      "symbol": "SOXX",
+      "name": "반도체 ETF",
+      "kind": "etf",
+      "price": 130.95,
+      "prev": 131.86,
+      "chg_pct": -0.69,
+      "volume": 29305845,
+      "market_date_us": "12/08"
+    },
+    "XLF": {
+      "symbol": "XLF",
+      "name": "금융 ETF",
+      "kind": "etf",
+      "price": 56.37,
+      "prev": 56.25,
+      "chg_pct": 0.21,
+      "volume": 35422336,
+      "market_date_us": "12/08"
+    },
+    "EWY": {
+      "symbol": "EWY",
+      "name": "한국 ETF(EWY)",
+      "kind": "kr_proxy",
+      "price": 146.53,
+      "prev": 144.15,
+      "chg_pct": 1.65,
+      "volume": 7560095,
+      "market_date_us": "12/08"
+    },
+    "NVDA": {
+      "symbol": "NVDA",
+      "name": "엔비디아",
+      "kind": "stock",
+      "price": 129.86,
+      "prev": 130.87,
+      "chg_pct": -0.77,
+      "volume": 229869305,
+      "market_date_us": "12/08"
+    },
+    "AMD": {
+      "symbol": "AMD",
+      "name": "AMD",
+      "kind": "stock",
+      "price": 418.96,
+      "prev": 428.69,
+      "chg_pct": -2.27,
+      "volume": 19587355,
+      "market_date_us": "12/08"
+    },
+    "INTC": {
+      "symbol": "INTC",
+      "name": "인텔",
+      "kind": "stock",
+      "price": 55.35,
+      "prev": 55.64,
+      "chg_pct": -0.52,
+      "volume": 66227210,
+      "market_date_us": "12/08"
+    },
+    "TSM": {
+      "symbol": "TSM",
+      "name": "TSMC",
+      "kind": "stock",
+      "price": 337.64,
+      "prev": 340.8,
+      "chg_pct": -0.93,
+      "volume": 13370053,
+      "market_date_us": "12/08"
+    },
+    "AAPL": {
+      "symbol": "AAPL",
+      "name": "애플",
+      "kind": "stock",
+      "price": 354.05,
+      "prev": 349.46,
+      "chg_pct": 1.31,
+      "volume": 37178375,
+      "market_date_us": "12/08"
+    },
+    "MSFT": {
+      "symbol": "MSFT",
+      "name": "마이크로소프트",
+      "kind": "stock",
+      "price": 476.88,
+      "prev": 458.57,
+      "chg_pct": 3.99,
+      "volume": 26398709,
+      "market_date_us": "12/08"
+    },
+    "TSLA": {
+      "symbol": "TSLA",
+      "name": "테슬라",
+      "kind": "stock",
+      "price": 364.7,
+      "prev": 368.12,
+      "chg_pct": -0.93,
+      "volume": 40216137,
+      "market_date_us": "12/08"
+    },
+    "AMZN": {
+      "symbol": "AMZN",
+      "name": "아마존",
+      "kind": "stock",
+      "price": 259.43,
+      "prev": 255.26,
+      "chg_pct": 1.63,
+      "volume": 30869670,
+      "market_date_us": "12/08"
+    },
+    "GOOGL": {
+      "symbol": "GOOGL",
+      "name": "알파벳",
+      "kind": "stock",
+      "price": 284.55,
+      "prev": 287.75,
+      "chg_pct": -1.11,
+      "volume": 29857520,
+      "market_date_us": "12/08"
+    },
+    "META": {
+      "symbol": "META",
+      "name": "메타",
+      "kind": "stock",
+      "price": 660.62,
+      "prev": 650.6,
+      "chg_pct": 1.54,
+      "volume": 16800672,
+      "market_date_us": "12/08"
+    },
+    "005930.KS": {
+      "symbol": "005930.KS",
+      "name": "삼성전자(KRX, 전일 종가)",
+      "kind": "kr_actual",
+      "price": 181550.0,
+      "prev": 181550.0,
+      "chg_pct": 0.0,
+      "volume": 8347634,
+      "market_date_us": "12/09"
+    },
+    "000660.KS": {
+      "symbol": "000660.KS",
+      "name": "SK하이닉스(KRX, 전일 종가)",
+      "kind": "kr_actual",
+      "price": 1235000.0,
+      "prev": 1235000.0,
+      "chg_pct": 0.0,
+      "volume": 1616695,
+      "market_date_us": "12/09"
+    }
+  },
+  "news": [
+    {
+      "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About Where the S&P 500 Is Headed Next",
+      "summary": "The Shiller P/E ratio is flashing a rare warning, but the smartest move for investors may not be what history initially suggests.",
+      "link": "https://www.fool.com/investing/2026/12/08/the-stock-market-just-flashed-a-warning-for-only-the-6th-time-in-156-years-and-history-is-clear-about-where-the-s-and-p-500-is-headed-next/?.tsrc=rss"
+    },
+    {
+      "title": "Kevin Warsh’s Longtime Partner Stanley Druckenmiller Said Paul Volcker’s Rate Hikes Gave America ’20 Years of Prosperity.’ The Fed Is Set to Raise Rates Tomorrow. Here’s What Volcker’s Hikes Did to a 66-Year-Old With $500,000 in Stocks",
+      "summary": "The Federal Reserve is expected to raise rates Wednesday, days after a report of job losses. It has done that twice in 94 rate hikes since 1982. Stanley Druckenmiller, Fed Chair Kevin Warsh's longtime partner, calls Paul Volcker his favorite central banker. Here's what Volcker's hikes did to a 66-year-old with $500,000 in stocks.",
+      "link": "https://247wallst.com/investing/2026/12/08/kevin-warshs-longtime-partner-stanley-druckenmiller-said-paul-volckers-rate-hikes-gave-america-20-years-of-prosperity-the-fed-is-set-to-raise-rates-tomorrow-heres-what-volckers-hikes-did/?.tsrc=rss"
+    },
+    {
+      "title": "59% of Stocks Now Beat the S&P 500. Is Mag7 Dominance Over?",
+      "summary": "S&P 500 breadth turns positive as 59% of stocks beat the index. See why 1973 and 2000 complicate the signal.",
+      "link": "https://beincrypto.com/sp-500-market-breadth-turns-positive/?.tsrc=rss"
+    },
+    {
+      "title": "S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision — NVDA, ANT, TSLA, LULU In Focus",
+      "summary": "U.S. Department of Justice accused a man of working on behalf of Megaspeed International to divert Nvidia chips to China.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-dow-stage-mild-comeback-as-investors-brace-for-fed-decision-nvda-ant-tsla-lulu-in-focus/cN5jWvGR9vT?.tsrc=rss"
+    },
+    {
+      "title": "Review & Preview: Pre-Fed Bump",
+      "summary": "Stocks rose ahead of the Fed’s last meeting of 2026. But the real fireworks could come later in the week.",
+      "link": "https://finance.yahoo.com/m/f8eeff64-0d03-37c8-8793-2261bad55e49/review-%26-preview%3A-pre-fed-bump.html?.tsrc=rss"
+    },
+    {
+      "title": "Nvidia 10-Q filing risks: delay, disclosure, and governance concerns",
+      "summary": "Investing.com -- NVIDIA Corporation (NVDA) faces a Wednesday, Dec 9 deadline to file its Form 10-Q for the October quarter, after the company announced a delay last week and received a five-day extension.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-filing-risks-042559803.html?.tsrc=rss"
+    },
+    {
+      "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
+      "summary": "The firm sees AI agents eventually accounting for 50% of the server market, twice the 25% it expects for host chips.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/intc-stock-intel-nvidia-ai-server-cpu-share-ai-agents-double-opportunity/cN5jjaBR9vO?.tsrc=rss"
+    },
+    {
+      "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+      "summary": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap.",
+      "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss"
+    },
+    {
+      "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’",
+      "summary": "The biggest catalyst this week for markets is the Federal Reserve’s policy decision, expected on Wednesday, as markets widely anticipate a 25 bps rate hike.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-slip-ahead-of-fed-rate-decision-trump-demands-lowest-interest-rate-of-any-country/cN5j1SYR9va?.tsrc=rss"
+    },
+    {
+      "title": "Asia stocks slip on tech losses ahead of Fed decision; RBNZ raises rates",
+      "summary": "Investing.com-- Asian stocks fell on Wednesday as technology shares retreated amid persistent concerns over artificial intelligence investments and regulatory risks, while investors braced for a widely expected U.S. Federal Reserve rate hike.",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-slip-tech-losses-032545401.html?.tsrc=rss"
+    },
+    {
+      "title": "The SpaceX and Tesla Merger Is Dead. Here's Why SpaceX Is Better Off by Itself in 2027.",
+      "summary": "A SpaceX and Tesla merger would have upended the SpaceX investment thesis.",
+      "link": "https://www.fool.com/investing/2026/12/08/the-spacex-and-tesla-merger-is-dead-here-s-why-spacex-is-better-off-by-itself-in-2027/?.tsrc=rss"
+    },
+    {
+      "title": "SpaceX CFO Sees A Future With Tesla Even Without A ‘Marriage’ — One Investor Says 30% Premium Is Still Possible",
+      "summary": "SpaceX shareholder Doug Clinton puts the odds of a 2027 merger at 90%. He favors a 10% to 20% premium for Tesla but thinks 30% is still possible.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/spacex-cfo-future-tesla-without-marriage-investor-premium-still-possible/cN5jLD4R9vP?.tsrc=rss"
+    },
+    {
+      "title": "Here’s Why You Should Buy Tesla (TSLA) Heading into 2027",
+      "summary": "We just published the list of the 10 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027 and Tesla, Inc. (NASDAQ:TSLA) ranked 7th on this list. Leopold Aschenbrenner, founder of artificial intelligence-focused investment firm Situational Awareness LP, believes robotics could be approaching a major technological breakthrough in 2027. In his firm’s third-quarter […]",
+      "link": "https://finance.yahoo.com/technology/ai/articles/why-buy-tesla-tsla-heading-002054328.html?.tsrc=rss"
+    },
+    {
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-tesla-spacex-mega-235444239.html?.tsrc=rss"
+    },
+    {
+      "title": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
+      "summary": "News Highlights: Mark Papermaster promoted to president and chief technology officer.Dan McNamara, Vamsi Boppana, Jack Huynh and Salil Raje promoted to executive vice president.Anush Elangovan promoted to senior vice president, Central Software Engineering, joining the AMD executive team.Forrest Norrod and David Wang to retire in 2027. SANTA CLARA, Calif., Dec. 08, 2026 (GLOBE NEWSWIRE) -- AMD (NA",
+      "link": "https://finance.yahoo.com/technology/articles/amd-announces-executive-appointments-leadership-210500799.html?.tsrc=rss"
+    },
+    {
+      "title": "Advanced Micro Devices vs. Arm: Which Stock Is the Better Buy for 2027?",
+      "summary": "One of these chip companies sells the GPUs and racks driving AI data center growth, while the other collects royalties on nearly every smartphone.",
+      "link": "https://www.fool.com/coverage/better-buy/2026/12/08/advanced-micro-devices-vs-arm-which-stock-is-the-better-buy-for-2027/?.tsrc=rss"
+    },
+    {
+      "title": "The Call Advanced Micro Devices Bulls Got Right Before A 94% Rally",
+      "summary": "If Advanced Micro Devices sat on your watchlist instead of in your portfolio, the outcome may feel like a missed shot. Investors who held Advanced Micro Devices over the past year are up 93.9%, including dividends. That kind of move invites a harder question. Back on 2025-12-07, when bulls were banking on 31% revenue growth over a decade, what would have told you that aggressive AI and data center",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/call-advanced-micro-devices-bulls-201039357.html?.tsrc=rss"
+    },
+    {
+      "title": "Cathie Wood Just Bought $7.9 Million of This Red-Hot Chip Stock",
+      "summary": "ARK Invest Snaps Up AMD Shares as AI Expands Beyond Data Centers",
+      "link": "https://finance.yahoo.com/technology/articles/cathie-wood-just-bought-7-200946029.html?.tsrc=rss"
+    },
+    {
+      "title": "Long-Term Signal Flashing For Struggling AMD Stock",
+      "summary": "AMD's 31% quarterly deficit has the chip stock testing a historically bullish trendline",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/long-term-signal-flashing-struggling-200308326.html?.tsrc=rss"
+    },
+    {
+      "title": "Stock Market News, Dec. 8, 2026: Dow ends up over 300 points and snaps a 3-day slide as cybersecurity stocks climb; S&P 500 and Nasdaq also finish higher; Fed meeting kicks off - MarketWatch",
+      "summary": "Stock Market News, Dec. 8, 2026: Dow ends up over 300 points and snaps a 3-day slide as cybersecurity stocks climb; S&P 500 and Nasdaq also finish higher; Fed meeting kicks off MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ2N1SjQyejFoTHk3cEhLdlp2R0Faa05HOEhLQlo2aWFYem9aMFNuWWhybzJvUWVOVWctVmQwQ3o1YUJfbGhtU01tOFMwYTV5WUh2aDJPZ2wwamVxVWVKZG9tdTV5R3Frbm9SMHpTOTFwU0hpWlhIQTFVTFlwQkRITmhNM3RrNGNjVzlOY2FOSm8xV0JzQllpSVg4S091bS14QU5zcG9Bb21XR2VhSzhHczFFMzNfQXhqWWNsMlJqeUh0MUZhcGR4Yg?oc=5"
+    },
+    {
+      "title": "Stock futures slip as traders await Fed interest rate decision: Live updates - CNBC",
+      "summary": "Stock futures slip as traders await Fed interest rate decision: Live updates CNBC",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BWlQ0QWdUZGJhV0ZSbENBSWlJcWp0Vi1TeEpGTEhINVlYV2t4SmNoc0NLZV9keW5XRFU2S1daSGtZbmZmZ1JmSS10VG5EbEIyQjMwRWxhWTNqQmNKNW5qZkE2OXpfYlVyZDZ1VUo3Z0VWeDdkN29j0gF8QVVfeXFMUFBadUNVcFhQVVB4MG4weE51TDZEbXRaUEY1amVjOXFNQnc4Ui1KSnhnSTMxSFpDS0RzS2xxcnhXeEplak1QbHQ3eERVQ0FpOXMzZHB2eGJkcDcwNVpWeS1ySmF1ZG9fZVVwNlRpZGxtU2F6U2hvRW50Q3Vxaw?oc=5"
+    },
+    {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus - Yahoo Finance",
+      "summary": "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb, with Fed in focus Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFNzZk9LZV90d1NMX0RTR2tUdEl6S0hYUl85WUVhci1mU2dhTDlCam1FOGgxTzFvU2VaUlpVbmVic0pvOXBLbjFfai0wRG5wMlhDX1BrOHdoWmp6V29IWlhKMjBTcG5kaHJCaFdRRzlTS0JJNFBFYXQ5YWhKLVhGYXl4TWc1LVkyM0kwQ0dkOTVZMkdGRTZJN1JJNjB4N0QwZTZOMjdHcw?oc=5"
+    },
+    {
+      "title": "Stock market today: Nasdaq, S&P 500, and Dow slide as chip stocks fall, bitcoin stabilizes - Yahoo Finance",
+      "summary": "Stock market today: Nasdaq, S&P 500, and Dow slide as chip stocks fall, bitcoin stabilizes Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWG9wWEhpMW1ZUWVhR2dIeFlTdEpubFo0QzMtNmZQRFZub25TUkVyaG16NG9nZVU2Ul90czlnTnJBYThnQ2Q4VThsLVBFUVlhcm5ILVZ0cFcwajdZSl8yTXBGeEpNSmxwLVRfQkk5ZXVvU2tnSUZkS00tZks3S0lIZ08wdU1fY0R4UVNuQzFKNzUyY3NWRHBIQkVoYmVUYnBfUWttT29uZ09vLXZG?oc=5"
+    },
+    {
+      "title": "Nvidia put stocks on shaky ground. The Fed could add to the pressure - CNN",
+      "summary": "Nvidia put stocks on shaky ground. The Fed could add to the pressure CNN",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CNk12bTRXZlUtN0RMMmgtaTB4Y190MDJtcy0ycUJFdnNiNXRVNnRhRFo5N0lqTWt0S3ZQNXpYVkxianBfYkstTExsUF9IV1dEeXlEdHJoYkJaLUNla181MzZUNWxvNEh6N0xNaw?oc=5"
+    },
+    {
+      "title": "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
+      "summary": "Wall Street drops as AI growth worries mount, Tesla tumbles Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5"
+    }
+  ],
+  "us_date": "12/08",
+  "generated_at": "2026-12-09T14:56:42.777813+09:00"
+}
