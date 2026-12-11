@@ -1,0 +1,383 @@
+{
+  "quotes": {
+    "^IXIC": {
+      "symbol": "^IXIC",
+      "name": "나스닥",
+      "kind": "index",
+      "price": 23334.34,
+      "prev": 24063.38,
+      "chg_pct": -3.03,
+      "volume": 8123349000,
+      "market_date_us": "12/10"
+    },
+    "^GSPC": {
+      "symbol": "^GSPC",
+      "name": "S&P500",
+      "kind": "index",
+      "price": 7046.57,
+      "prev": 7258.07,
+      "chg_pct": -2.91,
+      "volume": 3282371000,
+      "market_date_us": "12/10"
+    },
+    "^DJI": {
+      "symbol": "^DJI",
+      "name": "다우존스",
+      "kind": "index",
+      "price": 49148.59,
+      "prev": 50735.17,
+      "chg_pct": -3.13,
+      "volume": 607510691,
+      "market_date_us": "12/10"
+    },
+    "^VIX": {
+      "symbol": "^VIX",
+      "name": "VIX",
+      "kind": "index",
+      "price": 26.09,
+      "prev": 26.23,
+      "chg_pct": -0.53,
+      "volume": 0,
+      "market_date_us": "12/11"
+    },
+    "^SOX": {
+      "symbol": "^SOX",
+      "name": "필라델피아반도체지수",
+      "kind": "index",
+      "price": 8794.94,
+      "prev": 9228.14,
+      "chg_pct": -4.69,
+      "volume": 0,
+      "market_date_us": "12/10"
+    },
+    "DX-Y.NYB": {
+      "symbol": "DX-Y.NYB",
+      "name": "달러인덱스",
+      "kind": "macro",
+      "price": 105.1,
+      "prev": 105.67,
+      "chg_pct": -0.54,
+      "volume": 0,
+      "market_date_us": "12/11"
+    },
+    "CL=F": {
+      "symbol": "CL=F",
+      "name": "WTI유가",
+      "kind": "macro",
+      "price": 77.33,
+      "prev": 81.91,
+      "chg_pct": -5.59,
+      "volume": 64426,
+      "market_date_us": "12/11"
+    },
+    "GC=F": {
+      "symbol": "GC=F",
+      "name": "금선물",
+      "kind": "macro",
+      "price": 3753.5,
+      "prev": 3745.8,
+      "chg_pct": 0.21,
+      "volume": 54833,
+      "market_date_us": "12/11"
+    },
+    "USDKRW=X": {
+      "symbol": "USDKRW=X",
+      "name": "원달러환율",
+      "kind": "macro",
+      "price": 1324.28,
+      "prev": 1324.28,
+      "chg_pct": -0.0,
+      "volume": 0,
+      "market_date_us": "12/11"
+    },
+    "QQQ": {
+      "symbol": "QQQ",
+      "name": "나스닥100 ETF",
+      "kind": "etf",
+      "price": 632.6,
+      "prev": 653.69,
+      "chg_pct": -3.23,
+      "volume": 57364712,
+      "market_date_us": "12/10"
+    },
+    "SOXX": {
+      "symbol": "SOXX",
+      "name": "반도체 ETF",
+      "kind": "etf",
+      "price": 128.74,
+      "prev": 135.55,
+      "chg_pct": -5.02,
+      "volume": 48863914,
+      "market_date_us": "12/10"
+    },
+    "XLF": {
+      "symbol": "XLF",
+      "name": "금융 ETF",
+      "kind": "etf",
+      "price": 54.67,
+      "prev": 56.2,
+      "chg_pct": -2.72,
+      "volume": 50357103,
+      "market_date_us": "12/10"
+    },
+    "EWY": {
+      "symbol": "EWY",
+      "name": "한국 ETF(EWY)",
+      "kind": "kr_proxy",
+      "price": 142.93,
+      "prev": 150.86,
+      "chg_pct": -5.26,
+      "volume": 15975873,
+      "market_date_us": "12/10"
+    },
+    "NVDA": {
+      "symbol": "NVDA",
+      "name": "엔비디아",
+      "kind": "stock",
+      "price": 125.57,
+      "prev": 132.82,
+      "chg_pct": -5.46,
+      "volume": 263043196,
+      "market_date_us": "12/10"
+    },
+    "AMD": {
+      "symbol": "AMD",
+      "name": "AMD",
+      "kind": "stock",
+      "price": 407.45,
+      "prev": 437.85,
+      "chg_pct": -6.94,
+      "volume": 26355733,
+      "market_date_us": "12/10"
+    },
+    "INTC": {
+      "symbol": "INTC",
+      "name": "인텔",
+      "kind": "stock",
+      "price": 53.28,
+      "prev": 57.55,
+      "chg_pct": -7.42,
+      "volume": 90102026,
+      "market_date_us": "12/10"
+    },
+    "TSM": {
+      "symbol": "TSM",
+      "name": "TSMC",
+      "kind": "stock",
+      "price": 324.26,
+      "prev": 341.43,
+      "chg_pct": -5.03,
+      "volume": 21797016,
+      "market_date_us": "12/10"
+    },
+    "AAPL": {
+      "symbol": "AAPL",
+      "name": "애플",
+      "kind": "stock",
+      "price": 341.43,
+      "prev": 352.27,
+      "chg_pct": -3.08,
+      "volume": 38426045,
+      "market_date_us": "12/10"
+    },
+    "MSFT": {
+      "symbol": "MSFT",
+      "name": "마이크로소프트",
+      "kind": "stock",
+      "price": 441.6,
+      "prev": 457.89,
+      "chg_pct": -3.56,
+      "volume": 24861601,
+      "market_date_us": "12/10"
+    },
+    "TSLA": {
+      "symbol": "TSLA",
+      "name": "테슬라",
+      "kind": "stock",
+      "price": 347.87,
+      "prev": 349.02,
+      "chg_pct": -0.33,
+      "volume": 31957892,
+      "market_date_us": "12/10"
+    },
+    "AMZN": {
+      "symbol": "AMZN",
+      "name": "아마존",
+      "kind": "stock",
+      "price": 249.89,
+      "prev": 257.55,
+      "chg_pct": -2.97,
+      "volume": 34786659,
+      "market_date_us": "12/10"
+    },
+    "GOOGL": {
+      "symbol": "GOOGL",
+      "name": "알파벳",
+      "kind": "stock",
+      "price": 271.98,
+      "prev": 282.54,
+      "chg_pct": -3.74,
+      "volume": 34649894,
+      "market_date_us": "12/10"
+    },
+    "META": {
+      "symbol": "META",
+      "name": "메타",
+      "kind": "stock",
+      "price": 649.34,
+      "prev": 651.17,
+      "chg_pct": -0.28,
+      "volume": 14743721,
+      "market_date_us": "12/10"
+    },
+    "005930.KS": {
+      "symbol": "005930.KS",
+      "name": "삼성전자(KRX, 전일 종가)",
+      "kind": "kr_actual",
+      "price": 175900.0,
+      "prev": 175900.0,
+      "chg_pct": 0.0,
+      "volume": 17111752,
+      "market_date_us": "12/11"
+    },
+    "000660.KS": {
+      "symbol": "000660.KS",
+      "name": "SK하이닉스(KRX, 전일 종가)",
+      "kind": "kr_actual",
+      "price": 1165000.0,
+      "prev": 1165000.0,
+      "chg_pct": 0.0,
+      "volume": 3289123,
+      "market_date_us": "12/11"
+    }
+  },
+  "news": [
+    {
+      "title": "Prediction: This S&P 500 ETF Will Outperform the S&P 500 Over the Next Decade. Here's Why.",
+      "summary": "Owning the same 500 stocks differently could produce better returns over the next 10 years.",
+      "link": "https://www.fool.com/investing/2026/12/11/prediction-etf-will-outperform-the-sp-500-over-the-next-decade-heres-why/?.tsrc=rss"
+    },
+    {
+      "title": "These 9 crowded ’quality havens’ are exposed to a bond rotation: BofA’s Hartnett",
+      "summary": "Investing.com -- Bank of America strategists say many investors are hiding in nine large-cap \"quality havens\" as stocks remain under pressure, and warn the crowded trade is the best short if allocators are forced to cut stocks for bonds.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/9-crowded-quality-havens-exposed-093209041.html?.tsrc=rss"
+    },
+    {
+      "title": "Asian chip stocks tumble as fresh AI fears deepen technology selloff",
+      "summary": "Investing.com -- Asian chip and technology stocks slumped on Friday as mounting concerns over the sustainability of artificial intelligence investment and expectations for further Federal Reserve tightening triggered a renewed selloff across the region’s technology-heavy markets, following steep losses on Wall Street.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/asian-chip-stocks-tumble-fresh-055042532.html?.tsrc=rss"
+    },
+    {
+      "title": "Take-Two Stock Fell 6% Before GTA 6 Won GOTY: Will It Rebound?",
+      "summary": "Take-Two stock closed 6.1% lower hours before GTA 6 won Game of the Year. Analysts split on whether shares can recover.",
+      "link": "https://beincrypto.com/take-two-stock-gta-6-goty/?.tsrc=rss"
+    },
+    {
+      "title": "Morgan Stanley’s Mike Wilson Says New ‘Cyclical Bull’ Began in November, Sees S&P 500 Hitting 8,700 as Early as June 2027",
+      "summary": "Quick Read Morgan Stanley strategist Mike Wilson says a new cyclical bull market began in November and sees the S&P 500 reaching 8,700 as early as June 2027 if investors begin anticipating a Federal Reserve pivot. Wilson believes the Fed...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-mike-wilson-says-043005391.html?.tsrc=rss"
+    },
+    {
+      "title": "AI stocks are getting hammered. Data center delays and power grid fears are why",
+      "summary": "A reality check on the AI trade is in full effect.",
+      "link": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html?.tsrc=rss"
+    },
+    {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries",
+      "summary": "Stocks were under pressure as central bank tightening, setbacks in the AI build-out, and worries about neocloud companies spooked markets.",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html?.tsrc=rss"
+    },
+    {
+      "title": "What Happens to Nvidia Stock if Jensen Huang Leaves for Good?",
+      "summary": "Nvidia lost its CEO and got him back within 11 days. Here is how to think about the shares if the board loses him again.",
+      "link": "https://www.fool.com/investing/2026/12/11/what-happens-to-nvidia-stock-if-jensen-huang-leaves-for-good/?.tsrc=rss"
+    },
+    {
+      "title": "Nvidia-Nscale Outlooks Blunt Asian Stock Markets",
+      "summary": "Asian stock markets declined on Friday, as traders weighed reports that Nvidia (NVDA)-backed datac",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/nvidia-nscale-outlooks-blunt-asian-103805138.html?.tsrc=rss"
+    },
+    {
+      "title": "Market Chatter: Nvidia-Linked Megaspeed Carried Out Business Dealings With Shuwei Shao Despite Rejecting Involvement",
+      "summary": "Nvidia-linked (NVDA) Megaspeed denied any business connection with Chinese businessman Shuwei Shao,",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-nvidia-linked-megaspeed-100040167.html?.tsrc=rss"
+    },
+    {
+      "title": "Elon Musk Is Saving Tesla's Best Chip for Optimus. Here's the Supplier That Wins.",
+      "summary": "Taiwan Semiconductor will soon benefit from a burgeoning robotics chip industry.",
+      "link": "https://www.fool.com/investing/2026/12/11/elon-musk-is-saving-teslas-best-chip-for-optimus-heres-the-supplier-that-wins/?.tsrc=rss"
+    },
+    {
+      "title": "Buying a Car That Can’t Drive Itself Will Feel Like Buying One “Without a Steering Wheel,” Says Rivian’s CEO",
+      "summary": "Key TakeawaysRivian CEO RJ Scaringe says a car that can’t drive itself will soon feel like one without a steering wheel. Rivian is right to keep spending on self-driving, but Tesla’s lead means it’s paying to catch up while burning cash.",
+      "link": "https://www.tikr.com/blog/buying-a-car-that-cant-drive-itself-will-feel-like-buying-one-without-a-steering-wheel-says-rivians-ceo?ref=yahoofinance&tlnk=yf-261211-frc8x22x&.tsrc=rss"
+    },
+    {
+      "title": "Market Chatter: Europeans Split on Tesla's Self-Driving Software Ahead of EU Vote",
+      "summary": "About 52% of Europeans surveyed support allowing Tesla's (TSLA) full self-driving software across Eu",
+      "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-europeans-split-tesla-093017301.html?.tsrc=rss"
+    },
+    {
+      "title": "SpaceX and Tesla Call Off Merger. This is the Stock I'd Want to Own Now (the Answer Might Surprise You)",
+      "summary": "In a securities filing, Tesla reported that the special committees of both Tesla and SpaceX were unable to come to terms.",
+      "link": "https://www.fool.com/investing/2026/12/11/spacex-tesla-call-off-merger-stock-want-own-now-answer-might-surprise/?.tsrc=rss"
+    },
+    {
+      "title": "Shots Fired: Tesla’s Miami Cybercab Rides Are “Currently $5.” That’s a Problem for Uber",
+      "summary": "Key TakeawaysTesla started Cybercab rides in Miami on Dec. 10 at a flat $5 a ride, for now.",
+      "link": "https://www.tikr.com/blog/shots-fired-teslas-miami-cybercab-rides-are-currently-5-thats-a-problem-for-uber?ref=yahoofinance&tlnk=yf-261211-r84244hj&.tsrc=rss"
+    },
+    {
+      "title": "AMD Lost 17% in a Week on AI Spending Fears. Citi Still Sees $720",
+      "summary": "Key TakeawaysAMD shares fell 17% in a week, along with Nvidia, after a report on OpenAI’s slowing revenue, Nvidia’s delayed filing and worries about how AI build-outs get financed. AMD put out no bad news of its own and still expects 2027 revenue to grow more than 80%, but much of that growth depends on OpenAI and one other customer, the two investors are most worried about.",
+      "link": "https://www.tikr.com/blog/amd-lost-17-in-a-week-on-ai-spending-fears-citi-still-sees-720?ref=yahoofinance&tlnk=yf-261210-cp6c7v9j&.tsrc=rss"
+    },
+    {
+      "title": "Advanced Micro Devices (AMD) Suffers a Larger Drop Than the General Market: Key Insights",
+      "summary": "The latest trading day saw Advanced Micro Devices (AMD) settling at $407.45, representing a -6.94% change from its previous close.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-suffers-214503062.html?.tsrc=rss"
+    },
+    {
+      "title": "AMD Sinks 7% on AI Financing Fears After Nscale Pauses Anthropic’s $45 Billion Data Center",
+      "summary": "Key TakeawaysAMD fell 7% today in a chip selloff, after Nscale paused a $45 billion data center for Anthropic over financing. Investors are rewarding Broadcom’s reported AI revenue and marking down AMD’s forecast AI revenue.",
+      "link": "https://www.tikr.com/blog/amd-sinks-7-on-ai-financing-fears-after-nscale-pauses-anthropics-45-billion-data-center?ref=yahoofinance&tlnk=yf-261210-q5j25p2g&.tsrc=rss"
+    },
+    {
+      "title": "Wall Street may be overlooking a critical AI bottleneck",
+      "summary": "Canaccord identifies two infrastructure stocks benefiting from persistent computing shortages.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/wall-street-may-overlooking-critical-201308446.html?.tsrc=rss"
+    },
+    {
+      "title": "AMD Stocks Rise 0.5% as Broadcom's 270% Custom Chip Growth Tests Merchant GPU Case",
+      "summary": "No company announcement moved AMD on Thursday; a rival's custom-silicon quarter did, and GuruFocus still rates the shares significantly overvalued.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-rise-0-5-200919112.html?.tsrc=rss"
+    },
+    {
+      "title": "Stock futures little changed after AI funding fears ripple through global markets: Live updates - CNBC",
+      "summary": "Stock futures little changed after AI funding fears ripple through global markets: Live updates CNBCStock market today: CPI report weighs on Dow, Nasdaq sinks with Jensen Huang's congressional hearing in focus Yahoo FinanceDow tumbles almost 1,600 points as rate hike reality collides with AI worries CNNWall St tumbles around 3% as AI fears jolt tech, more rate hikes seen ReutersStock Market News F",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5"
+    },
+    {
+      "title": "Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap - Bloomberg.com",
+      "summary": "Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5"
+    },
+    {
+      "title": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg.com",
+      "summary": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOUVpSVVxVnh5RThuNzMzYV9URXJWU2RKQXNoamhuU1ZOZW9MNkRyeU04M3RxNnRvMVU3VWN0ZGdaNEg1UFJwNEk5N1gxMFJJV1VQUk9oQUpnWVRoLWpINEN6Z3pOU3J5bGdvSTFWQXU1ZzY3RDVSZFlGaEVXUzhnREZqT0lsbEV5VlVkRlNSS1gyZGdI?oc=5"
+    },
+    {
+      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street - Yahoo Finance",
+      "summary": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5"
+    },
+    {
+      "title": "US Stock Market Today: Dow Jones, S&P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off - Kotak Neo",
+      "summary": "US Stock Market Today: Dow Jones, S&P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWnBpb3Y3MVpfMzRaMlU0NDJFZ1Y0akYxR1hEMjNlQ2pLbzk3WWFKTFJWU3lHX29CUWVkTU9hS1E1eVJaNDZqYkV4YW5aNFpsaUdKYkhlQXUtRG1nSmVOQW5nQVV4eXV4STRQVlZ3QVo1VWE0ZXNFU2V1X0Y2Q1Bfam54VGlKLXowYkdNQnlMNXBSbGdKbEp2cUhkYlpKU0JPcnlHcTA2UVR2YjBVYTY1bGQ3WEUzZDFXeEpsVkRvLUl5elk4b3RFZXBSNmhTRF9iMlVFZ1NpVjdRUHd6TEFYLW9CdUJwQmJPQlU0RnRqanFTUi00LWd4VGJuR09FRWlS?oc=5"
+    }
+  ],
+  "us_date": "12/10",
+  "generated_at": "2026-12-11T19:57:38.509136+09:00"
+}
