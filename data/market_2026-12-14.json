@@ -1,0 +1,383 @@
+{
+  "quotes": {
+    "^IXIC": {
+      "symbol": "^IXIC",
+      "name": "나스닥",
+      "kind": "index",
+      "price": 23587.96,
+      "prev": 23334.34,
+      "chg_pct": 1.09,
+      "volume": 9732739000,
+      "market_date_us": "12/11"
+    },
+    "^GSPC": {
+      "symbol": "^GSPC",
+      "name": "S&P500",
+      "kind": "index",
+      "price": 7066.17,
+      "prev": 7046.57,
+      "chg_pct": 0.28,
+      "volume": 3638493000,
+      "market_date_us": "12/11"
+    },
+    "^DJI": {
+      "symbol": "^DJI",
+      "name": "다우존스",
+      "kind": "index",
+      "price": 48993.88,
+      "prev": 49148.59,
+      "chg_pct": -0.31,
+      "volume": 606975879,
+      "market_date_us": "12/11"
+    },
+    "^VIX": {
+      "symbol": "^VIX",
+      "name": "VIX",
+      "kind": "index",
+      "price": 22.76,
+      "prev": 23.25,
+      "chg_pct": -2.11,
+      "volume": 0,
+      "market_date_us": "12/14"
+    },
+    "^SOX": {
+      "symbol": "^SOX",
+      "name": "필라델피아반도체지수",
+      "kind": "index",
+      "price": 9167.84,
+      "prev": 8794.95,
+      "chg_pct": 4.24,
+      "volume": 0,
+      "market_date_us": "12/11"
+    },
+    "DX-Y.NYB": {
+      "symbol": "DX-Y.NYB",
+      "name": "달러인덱스",
+      "kind": "macro",
+      "price": 105.72,
+      "prev": 105.51,
+      "chg_pct": 0.2,
+      "volume": 0,
+      "market_date_us": "12/14"
+    },
+    "CL=F": {
+      "symbol": "CL=F",
+      "name": "WTI유가",
+      "kind": "macro",
+      "price": 77.96,
+      "prev": 77.2,
+      "chg_pct": 0.98,
+      "volume": 27421,
+      "market_date_us": "12/14"
+    },
+    "GC=F": {
+      "symbol": "GC=F",
+      "name": "금선물",
+      "kind": "macro",
+      "price": 3714.1,
+      "prev": 3743.7,
+      "chg_pct": -0.79,
+      "volume": 33771,
+      "market_date_us": "12/14"
+    },
+    "USDKRW=X": {
+      "symbol": "USDKRW=X",
+      "name": "원달러환율",
+      "kind": "macro",
+      "price": 1326.52,
+      "prev": 1325.91,
+      "chg_pct": 0.05,
+      "volume": 0,
+      "market_date_us": "12/14"
+    },
+    "QQQ": {
+      "symbol": "QQQ",
+      "name": "나스닥100 ETF",
+      "kind": "etf",
+      "price": 640.57,
+      "prev": 632.6,
+      "chg_pct": 1.26,
+      "volume": 54955567,
+      "market_date_us": "12/11"
+    },
+    "SOXX": {
+      "symbol": "SOXX",
+      "name": "반도체 ETF",
+      "kind": "etf",
+      "price": 133.75,
+      "prev": 128.74,
+      "chg_pct": 3.89,
+      "volume": 50826812,
+      "market_date_us": "12/11"
+    },
+    "XLF": {
+      "symbol": "XLF",
+      "name": "금융 ETF",
+      "kind": "etf",
+      "price": 54.31,
+      "prev": 54.67,
+      "chg_pct": -0.66,
+      "volume": 40129287,
+      "market_date_us": "12/11"
+    },
+    "EWY": {
+      "symbol": "EWY",
+      "name": "한국 ETF(EWY)",
+      "kind": "kr_proxy",
+      "price": 142.39,
+      "prev": 142.93,
+      "chg_pct": -0.38,
+      "volume": 15002137,
+      "market_date_us": "12/11"
+    },
+    "NVDA": {
+      "symbol": "NVDA",
+      "name": "엔비디아",
+      "kind": "stock",
+      "price": 127.53,
+      "prev": 125.57,
+      "chg_pct": 1.56,
+      "volume": 273731713,
+      "market_date_us": "12/11"
+    },
+    "AMD": {
+      "symbol": "AMD",
+      "name": "AMD",
+      "kind": "stock",
+      "price": 420.28,
+      "prev": 407.45,
+      "chg_pct": 3.15,
+      "volume": 24161453,
+      "market_date_us": "12/11"
+    },
+    "INTC": {
+      "symbol": "INTC",
+      "name": "인텔",
+      "kind": "stock",
+      "price": 54.65,
+      "prev": 53.28,
+      "chg_pct": 2.57,
+      "volume": 80294830,
+      "market_date_us": "12/11"
+    },
+    "TSM": {
+      "symbol": "TSM",
+      "name": "TSMC",
+      "kind": "stock",
+      "price": 330.97,
+      "prev": 324.26,
+      "chg_pct": 2.07,
+      "volume": 12935209,
+      "market_date_us": "12/11"
+    },
+    "AAPL": {
+      "symbol": "AAPL",
+      "name": "애플",
+      "kind": "stock",
+      "price": 338.65,
+      "prev": 341.43,
+      "chg_pct": -0.81,
+      "volume": 41328814,
+      "market_date_us": "12/11"
+    },
+    "MSFT": {
+      "symbol": "MSFT",
+      "name": "마이크로소프트",
+      "kind": "stock",
+      "price": 439.91,
+      "prev": 441.6,
+      "chg_pct": -0.38,
+      "volume": 26952546,
+      "market_date_us": "12/11"
+    },
+    "TSLA": {
+      "symbol": "TSLA",
+      "name": "테슬라",
+      "kind": "stock",
+      "price": 349.17,
+      "prev": 347.87,
+      "chg_pct": 0.37,
+      "volume": 31272601,
+      "market_date_us": "12/11"
+    },
+    "AMZN": {
+      "symbol": "AMZN",
+      "name": "아마존",
+      "kind": "stock",
+      "price": 252.39,
+      "prev": 249.89,
+      "chg_pct": 1.0,
+      "volume": 36233623,
+      "market_date_us": "12/11"
+    },
+    "GOOGL": {
+      "symbol": "GOOGL",
+      "name": "알파벳",
+      "kind": "stock",
+      "price": 268.85,
+      "prev": 271.98,
+      "chg_pct": -1.15,
+      "volume": 44913763,
+      "market_date_us": "12/11"
+    },
+    "META": {
+      "symbol": "META",
+      "name": "메타",
+      "kind": "stock",
+      "price": 687.34,
+      "prev": 649.34,
+      "chg_pct": 5.85,
+      "volume": 22297686,
+      "market_date_us": "12/11"
+    },
+    "005930.KS": {
+      "symbol": "005930.KS",
+      "name": "삼성전자(KRX, 전일 종가)",
+      "kind": "kr_actual",
+      "price": 175500.0,
+      "prev": 175500.0,
+      "chg_pct": 0.0,
+      "volume": 16698994,
+      "market_date_us": "12/14"
+    },
+    "000660.KS": {
+      "symbol": "000660.KS",
+      "name": "SK하이닉스(KRX, 전일 종가)",
+      "kind": "kr_actual",
+      "price": 1191000.0,
+      "prev": 1191000.0,
+      "chg_pct": 0.0,
+      "volume": 2739983,
+      "market_date_us": "12/14"
+    }
+  },
+  "news": [
+    {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures waver with AI trade in focus",
+      "summary": "Stocks enter the last full week of trading before the Christmas holiday season with the AI trade in focus.",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html?.tsrc=rss"
+    },
+    {
+      "title": "Nasdaq-100 Is Still Up 455% From 2015 Peak – This Tech Analyst Says AI Bears Risk Missing Another Rally",
+      "summary": "Beth Kindig warned that investors fearing an AI bubble risk missing another rally, citing the Nasdaq-100’s 725% surge since its 2015 low.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq100-2015-peak-tech-analyst-ai-bears-risk-missing-another-rally/cN5v85IR9CY?.tsrc=rss"
+    },
+    {
+      "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus",
+      "summary": "U.S. benchmark indexes ended last week lower amid market pressures including a tech selloff and a hike in benchmark interest rates.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-weekly-loss-markets-await-key-inflation-data-vktx-pfg-ccmp-arm-flut-stocks-in-focus/cN5v0SAR9C4?.tsrc=rss"
+    },
+    {
+      "title": "U.S. stock futures rise as Wall St nurses weekly losses on AI, rate jitters",
+      "summary": "Investing.com-- U.S. stock index futures rose early-Monday, with Wall Street eying some recovery from deep, artificial intelligence and technology-driven losses logged last week.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-014057872.html?.tsrc=rss"
+    },
+    {
+      "title": "If Another Stock Market Crash Comes, History Says What Happens to Index Fund Dividends",
+      "summary": "In the worst of the past four crashes, stocks lost more than half their value. The dividend fell far less.",
+      "link": "https://www.fool.com/investing/2026/12/13/if-another-stock-market-crash-comes-history-says-what-happens-to-index-fund-dividends/?.tsrc=rss"
+    },
+    {
+      "title": "Market Chatter: Nvidia Chip Probe Draws Scrutiny to Alice Huang's Continued Role at Megaspeed",
+      "summary": "Alice Huang continued directing business for Megaspeed through a closely affiliated Chinese company",
+      "link": "https://finance.yahoo.com/technology/articles/market-chatter-nvidia-chip-probe-091954999.html?.tsrc=rss"
+    },
+    {
+      "title": "Nvidia Investors Who Bought at the Peak Need an 84% Gain to Break Even. Here's What It Would Take.",
+      "summary": "Nvidia's business is still growing fast, but the stock needs more than good numbers to return to its October 2026 high.",
+      "link": "https://www.fool.com/investing/2026/12/14/nvidia-investors-who-bought-peak-need-84-gain-to-break-even-what-it-would-take/?.tsrc=rss"
+    },
+    {
+      "title": "How Much Capital Gains Tax Will a 59-Year-Old Owe on $500,000 of Nvidia Stock She Inherits From Her Father?",
+      "summary": "She expects the IRS to claim a huge slice of her father's decades of Nvidia gains. A little-known tax rule changes the math, but the same stock's recent slide and one lifetime-gift mistake could flip everything.",
+      "link": "https://247wallst.com/personal-finance/2026/12/14/how-much-capital-gains-tax-will-a-59-year-old-owe-on-500000-of-nvidia-stock-she-inherits-from-her-father/?.tsrc=rss"
+    },
+    {
+      "title": "A New Rule Opens 401(k)s to Crypto. Bitcoin Fits Best.",
+      "summary": "A new federal rule does not require any employer to offer crypto, but it does provide a six-part checklist for judging which coins belong in a retirement plan.",
+      "link": "https://www.fool.com/investing/2026/12/14/a-new-rule-opens-401-k-s-to-crypto-bitcoin-fits-best/?.tsrc=rss"
+    },
+    {
+      "title": "Overnight Stock Trading Is Here: What It Could Mean for Markets",
+      "summary": "On Dec. 6, 2026, the U.S. exchanges began overnight trading. Is change in the air?",
+      "link": "https://www.fool.com/investing/2026/12/14/overnight-stock-trading-is-here-what-it-could-mean-for-markets/?.tsrc=rss"
+    },
+    {
+      "title": "Michael Burry Hails Tesla Rival BYD As World’s ‘Most Advantaged’ Carmaker — Sees ‘Tremendous Upside’ In His Top HK Bet",
+      "summary": "Burry said even the Great Depression was kinder to U.S. stocks than Hong Kong’s prolonged market downturn.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-tesla-rival-byd-advantaged-carmaker-tremendous-upside-top-hk-bet/cN5vnBuR9CF?.tsrc=rss"
+    },
+    {
+      "title": "Elon Musk Agrees ‘Universal Epic Income’ Means Everyone Lives Better Than John D. Rockefeller as the Cost of a Great Life Drops Close to Zero",
+      "summary": "Quick Read Elon Musk endorsed the idea of \"universal epic income,\" arguing that AI and robots could make everyday goods and services so affordable that everyone eventually enjoys a higher standard of living than today’s billionaires. The concept centers on...",
+      "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-agrees-universal-epic-023005691.html?.tsrc=rss"
+    },
+    {
+      "title": "Did Jensen Huang's Bombshell Testimony in Front of Congress Lead SpaceX and Tesla to Call Off Their Merger?",
+      "summary": "SpaceX and Tesla's decision to abandon merger talks caught investors off guard.",
+      "link": "https://www.fool.com/investing/2026/12/13/did-jensen-huang-s-bombshell-testimony-in-front-of-congress-lead-spacex-and-tesla-to-call-off-their-merger/?.tsrc=rss"
+    },
+    {
+      "title": "TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+      "summary": "Tesla lost its merger premium, Nvidia faced Congress, and GameStop reached for fresh cash in a bruising week for market favorites.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/tsla-gme-nvda-avgo-lulu-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5vhWcR9C2?.tsrc=rss"
+    },
+    {
+      "title": "Tesla (TSLA) Stock Gets Fair Value Trim After SpaceX Merger Talks End",
+      "summary": "Tesla’s central fair value estimate has shifted slightly to US$408.23 per share, which sets a fresh reference point for how some analysts frame their price targets today. The change reflects a reset in expectations after the collapse of the proposed SpaceX merger and a stronger focus on Tesla’s own execution in areas such as AI, autonomy and energy storage. As you read on, you will see how those m",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-stock-gets-fair-003643340.html?.tsrc=rss"
+    },
+    {
+      "title": "No Nvidia Chip Renter Should “Trade at Valuations Higher Than Nvidia,” Says Jim Chanos. A Warning for AMD and Broadcom",
+      "summary": "Key TakeawaysShort seller Jim Chanos said “nobody in this space” should trade at a higher valuation than Nvidia, “the monopoly rent provider,” while talking about the companies that rent out its chips. At the Dec.",
+      "link": "https://www.tikr.com/blog/no-nvidia-chip-renter-should-trade-at-valuations-higher-than-nvidia-says-jim-chanos-a-warning-for-amd-and-broadcom?ref=yahoofinance&tlnk=yf-261213-qhqf6h98&.tsrc=rss"
+    },
+    {
+      "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘Too Much Money on the Line’",
+      "summary": "Quick Read Nvidia and Microsoft are reportedly coordinating a lobbying campaign with Meta, Amazon, AMD and other tech companies to oppose potential restrictions on open-weight AI models. The group is concerned that proposed AI safety requirements, including potential kill switches,...",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-microsoft-reportedly-rally-big-123005853.html?.tsrc=rss"
+    },
+    {
+      "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
+      "summary": "Analysts at IO Fund noted that these new rules could create additional compliance hurdles for Nvidia, AMD and other companies selling advanced computing chips.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM?.tsrc=rss"
+    },
+    {
+      "title": "Musk Touts “Grok Build” as AMD Cuts a Month of Work to a Week. That’s Good News for SpaceX",
+      "summary": "Key TakeawaysElon Musk promoted a post saying AMD cut the time to build a GPU diagnostic tool from a month to about a week with Grok Build, the coding agent from SpaceX’s xAI. The post’s figures come from xAI’s own customer story about one internal AMD tool, which doesn’t say what AMD pays.",
+      "link": "https://www.tikr.com/blog/musk-touts-grok-build-as-amd-cuts-a-month-of-work-to-a-week-thats-good-news-for-spacex?ref=yahoofinance&tlnk=yf-261212-5x6cpvg8&.tsrc=rss"
+    },
+    {
+      "title": "Forget Microsoft: AMD Has More to Lose if OpenAI Is “the WeWork of AI”",
+      "summary": "Key TakeawaysOpenAI’s enterprise revenue grew just 1% in November and its enterprise product ran 42% behind an internal fourth-quarter target, the Wall Street Journal reported. Coverage focused on Microsoft and Oracle, but AMD has more to lose because OpenAI’s 6-gigawatt GPU deal is central to its data center growth.",
+      "link": "https://www.tikr.com/blog/forget-microsoft-amd-has-more-to-lose-if-openai-is-the-wework-of-ai?ref=yahoofinance&tlnk=yf-261212-422487wr&.tsrc=rss"
+    },
+    {
+      "title": "BofA says 4 of 10 bear market warning signs are flashing red: Chart of the Day - Yahoo Finance",
+      "summary": "BofA says 4 of 10 bear market warning signs are flashing red: Chart of the Day Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPak1Fa3ZSM0h2V0N1V0l4cWF3MUctcC1qTUs2MV9DYlFwWGFqZ0Y4c2h3aDFNbjNmLUNrXzFGVm5kc0w0cjBnRFJpbEJHa0xabXZnbjNsVE9rRGlZUzRtV0RrQnVsWU5FSF96X3A1ZzZMWkpZLUsxOGJhVGNaLWh2NnNVUUEtV3lwMGRTWHZWZTRpQmRlNm94RjVHU1Zhb1RHYkZqTEhkRkJEMzRST2I0cV9zUXRvQ0M4WkxKaUNQUnB5MThOaGl5REthTGNocVk?oc=5"
+    },
+    {
+      "title": "Stock futures rise following a losing week for traders: Live updates - CNBC",
+      "summary": "Stock futures rise following a losing week for traders: Live updates CNBC",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjM2tpaTFfbndoRkc0Yzk5dXp2elo2NmtDSUdPaVJLZTliOHphc25XLVRkMl9qMzduYkMtMXhkQmxORE9yd0xqRk1sLVFaN2Ryel9JN3hUNi05b2xEWFhxWXUyTS1lRzBkeGVGSnBYdHd3bHE1Ynpj0gF8QVVfeXFMUFJBdHR4aVVhZ1REZEN0WjRQUVUyMExIanU5ZUNvRFBTZVpzN1JveG5FX0xrRXJHel83OHZsNEhWY21ZSk5qcjZLOHFvWFZ1NHd0Q1poaXJOY0NCckVvZklDQnh1ZGh5OGwwczlYbks3WnA0b3ZoT3NpMDdsZg?oc=5"
+    },
+    {
+      "title": "The Stock Market Just Did Something for Only the 2nd Time in 145 Years, and History Says This Happens Next in 2027 - The Motley Fool",
+      "summary": "The Stock Market Just Did Something for Only the 2nd Time in 145 Years, and History Says This Happens Next in 2027 The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY0tyZXduOVBwUzVYdmZRSWtTNVlSWmdiUk93Mk80LUVsUU9CcGpkN1NKOHl1YmtnMWJ3am9JSmlpZTZGUE9jcXVhcWgzZmRUNUNPN0lYQjVnLXhxY2tuNk5hWDkxRTdmRll5aVRLbl81a1hteXdEbDNLUURKeUNDUm9YQVZsN25RNkUyWVVLUHpleDZTZXNN?oc=5"
+    },
+    {
+      "title": "Stock Market News, Dec. 11, 2026: Nasdaq Rises, but Stocks Finish Lower for the Week - WSJ",
+      "summary": "Stock Market News, Dec. 11, 2026: Nasdaq Rises, but Stocks Finish Lower for the Week WSJ",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZkhXS29LTlB3Vm9teWxGZFhFOTAzc1g1LTUxaURST01OUXdnNGNlRllvVDl2cWV5WE5reWJHY1U1UDhoRzAtMmxVdDZEZ2tyT0pwWk9SNUZmeE9KQ3ljWjUybVlGTjBHMFlQQVZZSTdYZml2VnlwOEpvQkFxdEVFYkFlOEl5Tzg?oc=5"
+    },
+    {
+      "title": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Trade Mixed as Trump’s Council Hails ‘Fantastic’ Nov - Benzinga",
+      "summary": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Trade Mixed as Trump’s Council Hails ‘Fantastic’ Nov Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNRHMxa09neGs3LXdMcGhONEE0amhRd3VFNnVfWGpBOGE3a3lHQkhIcXhpdkFVZUNiM09sNE9qR2JNVWZsS3JSYVVvNmZBeGpTajNrY2EtcnJCdV80UHZiVGY1dC05SkJteTNfajZHNXdJWnZFcUwzN1RKZmZsY21CM1Jya3ZQSzB5VEdNVmwydEJHdVVza3NjeFZLS3JmQXNFWDlybUZGWUMtVEV0MkJ1clh4a0dfdXQybjhrblV4R1pyT09TOEJZOHZrUzBlN2xtUWdRR3NSbnVSOW1UeHBES3pnNElWRkk2SWlDZXlRLWRXMERZeGhIc3hQeWR1YnJCaENNM09reGhqRk01MXkwR01QOGNzdw?oc=5"
+    }
+  ],
+  "us_date": "12/11",
+  "generated_at": "2026-12-14T18:33:47.556254+09:00"
+}
