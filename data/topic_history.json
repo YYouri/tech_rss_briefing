@@ -1,19 +1,5 @@
 [
   {
-    "topic": "Advanced Packaging",
-    "title": "첨단 패키징, AI 반도체 판도 바꾸다",
-    "url": "",
-    "tags": "첨단패키징, 칩렛, CoWoS, 하이브리드본딩, 이종집적, KPC정보관리기술사",
-    "date": "2026-11-09T00:26:20.194271"
-  },
-  {
-    "topic": "Agentic AI",
-    "title": "Agentic AI, 자율 실행의 핵심",
-    "url": "",
-    "tags": "Agentic AI, AI Agent, LLM, 멀티 에이전트, Tool Use, KPC정보관리기술사",
-    "date": "2026-11-18T02:49:32.801326"
-  },
-  {
     "topic": "AI Inference Chip",
     "title": "AI Inference Chip 엣지 저전력 경쟁",
     "url": "",
@@ -75,5 +61,12 @@
     "url": "",
     "tags": "온디바이스AI, On-Device AI, Edge AI, 엣지AI, 모바일AI, KPC정보관리기술사",
     "date": "2026-12-04T10:33:45.626087"
+  },
+  {
+    "topic": "Agentic AI",
+    "title": "에이전틱 AI 완벽 가이드: 자율형 에이전트 입문",
+    "url": "",
+    "tags": "Agentic AI, AI 에이전트, 자율형 AI, 엔터프라이즈 AI, LLM 아키텍처, KPC정보관리기술사",
+    "date": "2026-12-19T00:04:51.728889"
   }
 ]
