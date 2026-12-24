@@ -1,0 +1,383 @@
+{
+  "quotes": {
+    "^IXIC": {
+      "symbol": "^IXIC",
+      "name": "나스닥",
+      "kind": "index",
+      "price": 25028.96,
+      "prev": 24745.98,
+      "chg_pct": 1.14,
+      "volume": 6637260000,
+      "market_date_us": "12/23"
+    },
+    "^GSPC": {
+      "symbol": "^GSPC",
+      "name": "S&P500",
+      "kind": "index",
+      "price": 7378.44,
+      "prev": 7318.07,
+      "chg_pct": 0.82,
+      "volume": 2125244000,
+      "market_date_us": "12/23"
+    },
+    "^DJI": {
+      "symbol": "^DJI",
+      "name": "다우존스",
+      "kind": "index",
+      "price": 50106.46,
+      "prev": 49781.23,
+      "chg_pct": 0.65,
+      "volume": 436793872,
+      "market_date_us": "12/23"
+    },
+    "^VIX": {
+      "symbol": "^VIX",
+      "name": "VIX",
+      "kind": "index",
+      "price": 15.68,
+      "prev": 17.35,
+      "chg_pct": -9.63,
+      "volume": 0,
+      "market_date_us": "12/23"
+    },
+    "^SOX": {
+      "symbol": "^SOX",
+      "name": "필라델피아반도체지수",
+      "kind": "index",
+      "price": 9831.26,
+      "prev": 9662.64,
+      "chg_pct": 1.75,
+      "volume": 0,
+      "market_date_us": "12/23"
+    },
+    "DX-Y.NYB": {
+      "symbol": "DX-Y.NYB",
+      "name": "달러인덱스",
+      "kind": "macro",
+      "price": 106.34,
+      "prev": 106.11,
+      "chg_pct": 0.22,
+      "volume": 0,
+      "market_date_us": "12/23"
+    },
+    "CL=F": {
+      "symbol": "CL=F",
+      "name": "WTI유가",
+      "kind": "macro",
+      "price": 81.26,
+      "prev": 84.34,
+      "chg_pct": -3.65,
+      "volume": 3075,
+      "market_date_us": "12/23"
+    },
+    "GC=F": {
+      "symbol": "GC=F",
+      "name": "금선물",
+      "kind": "macro",
+      "price": 3623.7,
+      "prev": 3607.3,
+      "chg_pct": 0.45,
+      "volume": 5711,
+      "market_date_us": "12/23"
+    },
+    "USDKRW=X": {
+      "symbol": "USDKRW=X",
+      "name": "원달러환율",
+      "kind": "macro",
+      "price": 1335.25,
+      "prev": 1336.33,
+      "chg_pct": -0.08,
+      "volume": 0,
+      "market_date_us": "12/23"
+    },
+    "QQQ": {
+      "symbol": "QQQ",
+      "name": "나스닥100 ETF",
+      "kind": "etf",
+      "price": 677.26,
+      "prev": 669.19,
+      "chg_pct": 1.21,
+      "volume": 30039782,
+      "market_date_us": "12/23"
+    },
+    "SOXX": {
+      "symbol": "SOXX",
+      "name": "반도체 ETF",
+      "kind": "etf",
+      "price": 143.13,
+      "prev": 140.61,
+      "chg_pct": 1.79,
+      "volume": 18890698,
+      "market_date_us": "12/23"
+    },
+    "XLF": {
+      "symbol": "XLF",
+      "name": "금융 ETF",
+      "kind": "etf",
+      "price": 55.52,
+      "prev": 55.25,
+      "chg_pct": 0.49,
+      "volume": 21411030,
+      "market_date_us": "12/23"
+    },
+    "EWY": {
+      "symbol": "EWY",
+      "name": "한국 ETF(EWY)",
+      "kind": "kr_proxy",
+      "price": 127.34,
+      "prev": 124.61,
+      "chg_pct": 2.19,
+      "volume": 8568107,
+      "market_date_us": "12/23"
+    },
+    "NVDA": {
+      "symbol": "NVDA",
+      "name": "엔비디아",
+      "kind": "stock",
+      "price": 140.81,
+      "prev": 134.93,
+      "chg_pct": 4.36,
+      "volume": 196558036,
+      "market_date_us": "12/23"
+    },
+    "AMD": {
+      "symbol": "AMD",
+      "name": "AMD",
+      "kind": "stock",
+      "price": 487.62,
+      "prev": 475.64,
+      "chg_pct": 2.52,
+      "volume": 15608814,
+      "market_date_us": "12/23"
+    },
+    "INTC": {
+      "symbol": "INTC",
+      "name": "인텔",
+      "kind": "stock",
+      "price": 58.0,
+      "prev": 56.87,
+      "chg_pct": 1.99,
+      "volume": 63877111,
+      "market_date_us": "12/23"
+    },
+    "TSM": {
+      "symbol": "TSM",
+      "name": "TSMC",
+      "kind": "stock",
+      "price": 349.85,
+      "prev": 347.09,
+      "chg_pct": 0.8,
+      "volume": 8077896,
+      "market_date_us": "12/23"
+    },
+    "AAPL": {
+      "symbol": "AAPL",
+      "name": "애플",
+      "kind": "stock",
+      "price": 342.43,
+      "prev": 341.54,
+      "chg_pct": 0.26,
+      "volume": 24339573,
+      "market_date_us": "12/23"
+    },
+    "MSFT": {
+      "symbol": "MSFT",
+      "name": "마이크로소프트",
+      "kind": "stock",
+      "price": 460.21,
+      "prev": 458.91,
+      "chg_pct": 0.28,
+      "volume": 12419035,
+      "market_date_us": "12/23"
+    },
+    "TSLA": {
+      "symbol": "TSLA",
+      "name": "테슬라",
+      "kind": "stock",
+      "price": 394.02,
+      "prev": 392.16,
+      "chg_pct": 0.47,
+      "volume": 20768537,
+      "market_date_us": "12/23"
+    },
+    "AMZN": {
+      "symbol": "AMZN",
+      "name": "아마존",
+      "kind": "stock",
+      "price": 273.24,
+      "prev": 272.83,
+      "chg_pct": 0.15,
+      "volume": 22760861,
+      "market_date_us": "12/23"
+    },
+    "GOOGL": {
+      "symbol": "GOOGL",
+      "name": "알파벳",
+      "kind": "stock",
+      "price": 289.42,
+      "prev": 289.92,
+      "chg_pct": -0.17,
+      "volume": 17970158,
+      "market_date_us": "12/23"
+    },
+    "META": {
+      "symbol": "META",
+      "name": "메타",
+      "kind": "stock",
+      "price": 730.22,
+      "prev": 732.04,
+      "chg_pct": -0.25,
+      "volume": 8088818,
+      "market_date_us": "12/23"
+    },
+    "005930.KS": {
+      "symbol": "005930.KS",
+      "name": "삼성전자(KRX, 전일 종가)",
+      "kind": "kr_actual",
+      "price": 182800.0,
+      "prev": 180800.0,
+      "chg_pct": 1.11,
+      "volume": 3301425,
+      "market_date_us": "12/23"
+    },
+    "000660.KS": {
+      "symbol": "000660.KS",
+      "name": "SK하이닉스(KRX, 전일 종가)",
+      "kind": "kr_actual",
+      "price": 1179000.0,
+      "prev": 1177000.0,
+      "chg_pct": 0.17,
+      "volume": 464618,
+      "market_date_us": "12/23"
+    }
+  },
+  "news": [
+    {
+      "title": "Does FDL Protect Your Stocks In A Crash?",
+      "summary": "Many investors keep large sums in First Trust's Dividend Leaders fund (FDL), an exchange-traded fund that trades like a stock and holds large US dividend payers. Over the past week it rose about 3%, while the S&P 500 fund, which holds about 500 large US companies, rose about 6%. Owners ask whether it protects the rest of their stocks. It did on ordinary bad days and in milder falls, but in the dee",
+      "link": "https://www.trefis.com/stock/fdl/articles/638098/fdl-dividend-etf-vs-the-s-p-500-in-big-falls/2026-12-23?.tsrc=rss"
+    },
+    {
+      "title": "Why Did SharkNinja Stock Fall?",
+      "summary": "SharkNinja stock fell 6.9% on Tuesday, December 22, while the S&P 500 slipped 0.4%. On the same day, the Food and Drug Administration said it was evaluating two of the company's LED face masks over safety concerns. What matters for an owner is whether the drop was SharkNinja's alone.",
+      "link": "https://www.trefis.com/stock/sn/articles/638073/why-did-sharkninja-stock-fall/2026-12-23?.tsrc=rss"
+    },
+    {
+      "title": "Update: Wall Street Advances Following US-China Trade Truce Extension",
+      "summary": "(Updates with market moves at the end of the day, and other changes, if any.) Stocks on Wall Stre",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-advances-following-us-214531400.html?.tsrc=rss"
+    },
+    {
+      "title": "How major US stock indexes fared Wednesday 12/23/2026",
+      "summary": "stocks rose in the last full day of trading for their holiday-shortened week. The Dow Jones Industrial Average added 0.",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html?.tsrc=rss"
+    },
+    {
+      "title": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy?",
+      "summary": "Nvidia's cheap valuation could look even more compelling through 2027.",
+      "link": "https://www.fool.com/investing/2026/12/23/nvidia-now-trades-at-15-times-earnings-below-the-s-and-p-500-is-it-a-no-brainer-buy/?.tsrc=rss"
+    },
+    {
+      "title": "Why Seabridge Gold Was a Golden Stock on Wednesday",
+      "summary": "The company reported notable progress on the regulatory front for a major play in British Columbia.",
+      "link": "https://www.fool.com/investing/2026/12/23/why-seabridge-gold-was-a-golden-stock-on-wednesday/?.tsrc=rss"
+    },
+    {
+      "title": "Taiwan’s Worst December in 26 Years Could Signal Trouble for Nvidia",
+      "summary": "Taiwan faces its worst December in 26 years as US chip restrictions threaten Nvidia. Is another sell-off coming, or is this a buying opportunity?",
+      "link": "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss"
+    },
+    {
+      "title": "Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’",
+      "summary": "Altimeter Capital has jumped back into Nvidia and CoreWeave, arguing that recent market turmoil has pushed their valuations into bargain territory, founder Brad Gerstner told CNBC in an interview.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/altimeter-s-brad-gerstner-scoops-up-nvidia-and-core-weave-after-steep-selloff-says-too-cheap-to-ignore/cNdk9NqRa73?.tsrc=rss"
+    },
+    {
+      "title": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
+      "summary": "SPCX shares closed up 3% after rising as much as 6% intraday on Wednesday, driven by multiple catalysts.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/space-x-shorts-lose-700-m-after-dual-starship-catch-and-report-of-250-b-nvidia-chip-buy-says-s3-partners-longs-gain-1-9-b/cNd1cFlRa75?.tsrc=rss"
+    },
+    {
+      "title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
+      "summary": "The chipmaker's investments have helped sustain demand for its own hardware, but growing concerns over AI financing could force it to become more selective in 2027.",
+      "link": "https://www.ibtimes.com/nvidia-ai-investments-chip-demand-2027-3811256?.tsrc=rss"
+    },
+    {
+      "title": "Tesla delivers its first Cybercab to a private owner",
+      "summary": "Tesla (TSLA) delivered its first Cybercab to a customer in Austin, Texas. Yahoo Finance Senior Autos Reporter and Senior Business Reporter Brooke DiPalma break down the story.",
+      "link": "https://finance.yahoo.com/video/tesla-delivers-its-first-cybercab-to-a-private-owner-214717308.html?.tsrc=rss"
+    },
+    {
+      "title": "ARK Sees Tesla Robotaxis Boosting Demand For Musk’s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
+      "summary": "Ark’s research suggests inexpensive robotaxi service could double vehicle miles traveled on U.S. urban roads by 2040.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/ark-sees-tesla-robotaxis-boosting-demand-for-musk-s-boring-company-tunnels-says-traffic-will-worsen-before-improving/cNd1c70Ra7P?.tsrc=rss"
+    },
+    {
+      "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
+      "summary": "At the end of September, hedge funds held $21.91 billion in the electric carmaker and $9.05 billion in a ride-hailing rival. How did the rival outrank the carmaker with $12.86 billion less? The ride-hailing stock appeared in 149 portfolios. The carmaker had 114 hedge fund holders. In our quarterly ranking of the most popular stocks […]",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html?.tsrc=rss"
+    },
+    {
+      "title": "Tesla buyers face surprising shift in year-end deals",
+      "summary": "Automakers are cutting electric vehicle incentives by nearly $5,000 just as Americans face record monthly car payments.",
+      "link": "https://www.thestreet.com/automotive/tesla-buyers-face-surprising-shift-in-year-end-deals?.tsrc=rss"
+    },
+    {
+      "title": "Did Tesla Really Sell 75% of Its Bitcoin?",
+      "summary": "Tesla's Bitcoin dump made headlines years ago, yet the story keeps resurfacing every earnings season. Filings reveal what the company still holds today, and whether those leftover coins carry any real weight for the crypto market.",
+      "link": "https://247wallst.com/investing/cryptocurrency/2026/12/23/did-tesla-really-sell-75-of-its-bitcoin/?.tsrc=rss"
+    },
+    {
+      "title": "Which cheap chip stocks are winning out",
+      "summary": "Host Brian Sozzi and his panel of experts weigh in on whether ultra-low P/E ratios in chip stocks signal bargains or warning signs. Today's panel includes Jessica Inskip, StockBrokers.com Director of Investor Research; Tiernan Ray, The Technology Letter Editor; Jacob Sonenshine, Barron's Reporter; and Matt Cerminaro, Ritholtz Wealth Management Research Associate and Exhibit A co-founder.",
+      "link": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html?.tsrc=rss"
+    },
+    {
+      "title": "Trump Warns Chip Export Bill Could Trigger Major Trade War",
+      "summary": "AMD and other chipmakers face fresh uncertainty over China.",
+      "link": "https://finance.yahoo.com/economy/policy/articles/trump-warns-chip-export-bill-211559057.html?.tsrc=rss"
+    },
+    {
+      "title": "Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value",
+      "summary": "AMD shares edged 0.19% lower to $474.76 on Wednesday morning after a 5.8% drop on Tuesday tied to the chip export bill.",
+      "link": "https://finance.yahoo.com/technology/articles/mizuho-picks-amd-stock-over-200347622.html?.tsrc=rss"
+    },
+    {
+      "title": "Oppenheimer Warns Chip Investors Are Overlooking Big Risk",
+      "summary": "Booming AI demand may not shield every chipmaker equally.",
+      "link": "https://finance.yahoo.com/technology/articles/oppenheimer-warns-chip-investors-overlooking-195812044.html?.tsrc=rss"
+    },
+    {
+      "title": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
+      "summary": "A 150-day window would open for Washington, the Netherlands and Japan to align on enforcement, once President Donald Trump approves the package.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/asml-reportedly-lobbying-congress-to-soften-match-act-enforcement-after-chip-bill-passes/cNdKv7SRa7G?.tsrc=rss"
+    },
+    {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges - Yahoo Finance",
+      "summary": "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges Yahoo FinanceDow closes above 50,000 as year-end rally gains steam, U.S.-China trade truce extended CNBCUS Stock Futures Steady Ahead of Inflation Report: Markets Wrap Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMHlVREFpald3MWNUaElIWmpyYW9meTJBbHZHcGZzeTlKWjBjanFXZHB3N1haMWxHTE9wVGtXZ0YzOEljYVBLV253MmhmVGI3cTVnekFENFFmRjFsRWZKSkl5bTQzN0FMN0FKNGRXN0J1bzlXQk1vVk0yREVBV3NmWnZ6UnFPV0NINEl3a2Z0TWcwTXV2T1UwTE1ab25IREpWLWxIVFhHM0UyS2QzT2ZvNGZR?oc=5"
+    },
+    {
+      "title": "If I Were Starting a Dividend Portfolio From Zero Today, This Is the ETF I'd Buy First - The Motley Fool",
+      "summary": "If I Were Starting a Dividend Portfolio From Zero Today, This Is the ETF I'd Buy First The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM3Z1RnI2bncyU2JrNk84MW9reVg5TlkyNTNNNGVaNWx3UVA5SGh4eEZ6MXRRT1hVZGpOc1RyU213akVsQ1BLZDdNOHU2eWlWNlZZa0p6RFg2emdJUkc5cjRRSHQ3c05lUkRLLTBlRGlOTkhGeEdDRS14eExEckl6MUJueGZxMzVmRF9wUjNPTGF4ZmlrMkZYUXhEalZtUWhzMnVoc3pyYnFxYzZuQVFBcVlXUTJRc2ZTUXZYaWE1MnE2WEdGeXc?oc=5"
+    },
+    {
+      "title": "Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut — NVDA, AN - Benzinga",
+      "summary": "Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut — NVDA, AN Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMXlKcDduVXBDT21wOXN1TjRHWGtyVy1OeHRyRUpOaDBiT0FmOXFOM1k1MmxiMTB4NElObE5WMWdhTHdFMGNTdlFGR014X2hvR3VZNlBSaXR2MmE0RTAyTWo5eVdpbVlXa1E5NmdaTXBuV2RYcnhaUjlXZUpCY0RfbHRPUGNfVXkxY0xid2NqeEl4RWRzUWs3V3IxWHRURFFZYTRQaHd1NkFaS3ZQZm8zMVdzQTFwdE0zUEJyeEtxRVJiS09hR2hIV3l2T1h0bHhGQVlLRHJpSUxYVDM0MTJWMy1hcW9WN3g2QnRObjBYWlZTb2lJNlkxcnFwRjE1N0xk?oc=5"
+    },
+    {
+      "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates - CNBC",
+      "summary": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates CNBC",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv0gF8QVVfeXFMTWhwN2hsQUZIR3BGeHJib3A2dWcwak0yV2pRM0hNMUpuc3ZIekE0LXhhTWJ6LVY1R0VCSlhKVXNGYkJrYmlLX2hUZTFOZzVmdlA5TGQyTUh1M2lhbTdaaGljN1hZM0FHYk9nX3hMZ29rZWRWQUFPdm5icFozeQ?oc=5"
+    },
+    {
+      "title": "Trump says chip export control bill could ignite a trade war - Yahoo Finance",
+      "summary": "Trump says chip export control bill could ignite a trade war Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTTZROWtwWFY4bGZ3QkN0VVV5NVJ1X0FMS1Ntb2NYWlRZV2pOLVB2OFMya2Y3WDdJckNoM3c1YklNVVpvWUxFZ2txck9leXZwaUthZXJBZU10SElVUUpTbmJkWXpyRE1XSG9ieTJYZGVob1lNalJsRGxLQ2o5RXNTY0JaSlBNdWR2bHlqZ09VR1VVZG5zMHQzdG05QzFRSXZINUZZekxYT19DZWJuZDBSMVl1SUNCUG05?oc=5"
+    }
+  ],
+  "us_date": "12/23",
+  "generated_at": "2026-12-24T10:36:15.345328+09:00"
+}
