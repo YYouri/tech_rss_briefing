@@ -1,0 +1,383 @@
+{
+  "quotes": {
+    "^IXIC": {
+      "symbol": "^IXIC",
+      "name": "나스닥",
+      "kind": "index",
+      "price": 25187.15,
+      "prev": 25028.96,
+      "chg_pct": 0.63,
+      "volume": 6177668000,
+      "market_date_us": "12/24"
+    },
+    "^GSPC": {
+      "symbol": "^GSPC",
+      "name": "S&P500",
+      "kind": "index",
+      "price": 7430.93,
+      "prev": 7378.44,
+      "chg_pct": 0.71,
+      "volume": 1107468000,
+      "market_date_us": "12/24"
+    },
+    "^DJI": {
+      "symbol": "^DJI",
+      "name": "다우존스",
+      "kind": "index",
+      "price": 50539.15,
+      "prev": 50106.46,
+      "chg_pct": 0.86,
+      "volume": 233653745,
+      "market_date_us": "12/24"
+    },
+    "^VIX": {
+      "symbol": "^VIX",
+      "name": "VIX",
+      "kind": "index",
+      "price": 14.82,
+      "prev": 15.68,
+      "chg_pct": -5.48,
+      "volume": 0,
+      "market_date_us": "12/24"
+    },
+    "^SOX": {
+      "symbol": "^SOX",
+      "name": "필라델피아반도체지수",
+      "kind": "index",
+      "price": 9743.25,
+      "prev": 9831.27,
+      "chg_pct": -0.9,
+      "volume": 0,
+      "market_date_us": "12/24"
+    },
+    "DX-Y.NYB": {
+      "symbol": "DX-Y.NYB",
+      "name": "달러인덱스",
+      "kind": "macro",
+      "price": 106.06,
+      "prev": 106.37,
+      "chg_pct": -0.29,
+      "volume": 0,
+      "market_date_us": "12/24"
+    },
+    "CL=F": {
+      "symbol": "CL=F",
+      "name": "WTI유가",
+      "kind": "macro",
+      "price": 80.93,
+      "prev": 81.29,
+      "chg_pct": -0.44,
+      "volume": 81783,
+      "market_date_us": "12/24"
+    },
+    "GC=F": {
+      "symbol": "GC=F",
+      "name": "금선물",
+      "kind": "macro",
+      "price": 3646.7,
+      "prev": 3618.6,
+      "chg_pct": 0.78,
+      "volume": 61849,
+      "market_date_us": "12/24"
+    },
+    "USDKRW=X": {
+      "symbol": "USDKRW=X",
+      "name": "원달러환율",
+      "kind": "macro",
+      "price": 1333.05,
+      "prev": 1336.25,
+      "chg_pct": -0.24,
+      "volume": 0,
+      "market_date_us": "12/24"
+    },
+    "QQQ": {
+      "symbol": "QQQ",
+      "name": "나스닥100 ETF",
+      "kind": "etf",
+      "price": 680.84,
+      "prev": 677.26,
+      "chg_pct": 0.53,
+      "volume": 18437086,
+      "market_date_us": "12/24"
+    },
+    "SOXX": {
+      "symbol": "SOXX",
+      "name": "반도체 ETF",
+      "kind": "etf",
+      "price": 141.76,
+      "prev": 143.13,
+      "chg_pct": -0.96,
+      "volume": 11293101,
+      "market_date_us": "12/24"
+    },
+    "XLF": {
+      "symbol": "XLF",
+      "name": "금융 ETF",
+      "kind": "etf",
+      "price": 56.1,
+      "prev": 55.52,
+      "chg_pct": 1.04,
+      "volume": 12018740,
+      "market_date_us": "12/24"
+    },
+    "EWY": {
+      "symbol": "EWY",
+      "name": "한국 ETF(EWY)",
+      "kind": "kr_proxy",
+      "price": 126.69,
+      "prev": 127.34,
+      "chg_pct": -0.51,
+      "volume": 5754531,
+      "market_date_us": "12/24"
+    },
+    "NVDA": {
+      "symbol": "NVDA",
+      "name": "엔비디아",
+      "kind": "stock",
+      "price": 141.83,
+      "prev": 140.81,
+      "chg_pct": 0.72,
+      "volume": 116821516,
+      "market_date_us": "12/24"
+    },
+    "AMD": {
+      "symbol": "AMD",
+      "name": "AMD",
+      "kind": "stock",
+      "price": 481.1,
+      "prev": 487.62,
+      "chg_pct": -1.34,
+      "volume": 9151990,
+      "market_date_us": "12/24"
+    },
+    "INTC": {
+      "symbol": "INTC",
+      "name": "인텔",
+      "kind": "stock",
+      "price": 57.07,
+      "prev": 58.0,
+      "chg_pct": -1.6,
+      "volume": 39582188,
+      "market_date_us": "12/24"
+    },
+    "TSM": {
+      "symbol": "TSM",
+      "name": "TSMC",
+      "kind": "stock",
+      "price": 348.11,
+      "prev": 349.85,
+      "chg_pct": -0.5,
+      "volume": 4008874,
+      "market_date_us": "12/24"
+    },
+    "AAPL": {
+      "symbol": "AAPL",
+      "name": "애플",
+      "kind": "stock",
+      "price": 345.67,
+      "prev": 342.43,
+      "chg_pct": 0.95,
+      "volume": 12929927,
+      "market_date_us": "12/24"
+    },
+    "MSFT": {
+      "symbol": "MSFT",
+      "name": "마이크로소프트",
+      "kind": "stock",
+      "price": 466.63,
+      "prev": 460.21,
+      "chg_pct": 1.4,
+      "volume": 7264202,
+      "market_date_us": "12/24"
+    },
+    "TSLA": {
+      "symbol": "TSLA",
+      "name": "테슬라",
+      "kind": "stock",
+      "price": 393.52,
+      "prev": 394.02,
+      "chg_pct": -0.13,
+      "volume": 13762933,
+      "market_date_us": "12/24"
+    },
+    "AMZN": {
+      "symbol": "AMZN",
+      "name": "아마존",
+      "kind": "stock",
+      "price": 274.21,
+      "prev": 273.24,
+      "chg_pct": 0.36,
+      "volume": 13949829,
+      "market_date_us": "12/24"
+    },
+    "GOOGL": {
+      "symbol": "GOOGL",
+      "name": "알파벳",
+      "kind": "stock",
+      "price": 292.91,
+      "prev": 289.42,
+      "chg_pct": 1.21,
+      "volume": 13247148,
+      "market_date_us": "12/24"
+    },
+    "META": {
+      "symbol": "META",
+      "name": "메타",
+      "kind": "stock",
+      "price": 736.89,
+      "prev": 730.22,
+      "chg_pct": 0.91,
+      "volume": 5385109,
+      "market_date_us": "12/24"
+    },
+    "005930.KS": {
+      "symbol": "005930.KS",
+      "name": "삼성전자(KRX, 전일 종가)",
+      "kind": "kr_actual",
+      "price": 183700.0,
+      "prev": 183700.0,
+      "chg_pct": 0.0,
+      "volume": 13599728,
+      "market_date_us": "12/24"
+    },
+    "000660.KS": {
+      "symbol": "000660.KS",
+      "name": "SK하이닉스(KRX, 전일 종가)",
+      "kind": "kr_actual",
+      "price": 1178000.0,
+      "prev": 1178000.0,
+      "chg_pct": 0.0,
+      "volume": 1938128,
+      "market_date_us": "12/24"
+    }
+  },
+  "news": [
+    {
+      "title": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027",
+      "summary": "American investors are hopeful about the stock market and confident in their own investing choices -- but should they be?",
+      "link": "https://www.fool.com/investing/2026/12/24/fidelity-survey-shows-americans-are-bullish-on-the-stock-market-for-2027/?.tsrc=rss"
+    },
+    {
+      "title": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm",
+      "summary": "U.S. government bonds traded in a tight band in the holiday-shortened week ending December 24, 2026, after slightly hotter-than-expected personal consumption expenditures inflation reinforced expectations for further Federal Reserve rate increases in 2027.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv?.tsrc=rss"
+    },
+    {
+      "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
+      "summary": "President Donald Trump told NBC News on Thursday that he does not plan to veto the sweeping export-control legislation.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss"
+    },
+    {
+      "title": "Rithm (RITM) Exceeds Market Returns: Some Facts to Consider",
+      "summary": "Rithm (RITM) closed the most recent trading day at $8.73, moving +1.39% from the previous trading session.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-exceeds-market-returns-221504588.html?.tsrc=rss"
+    },
+    {
+      "title": "Annaly Capital Management (NLY) Exceeds Market Returns: Some Facts to Consider",
+      "summary": "Annaly Capital Management (NLY) closed the most recent trading day at $18.2, moving +1.17% from the previous trading session.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-exceeds-221504288.html?.tsrc=rss"
+    },
+    {
+      "title": "Dan Ives Calls Chip Selloff Overdone Relative To AI Buildout Strength — Says Hyperscaler Capex Is The Next Catalyst",
+      "summary": "“I think chip stocks are way oversold relative to our view of where fundamentals and the AI buildout is going to be,” Ives said in an appearance on CNBC.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM?.tsrc=rss"
+    },
+    {
+      "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+      "summary": "A report of potentially massive AI chip purchases by SpaceX has put Nvidia back in the spotlight as investors weigh surging demand against ongoing trade uncertainty.",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/?.tsrc=rss"
+    },
+    {
+      "title": "Nvidia Just Flagged a New Risk for the AI Boom. Here's Where I'd Invest Instead in 2027.",
+      "summary": "Strong demand for artificial intelligence doesn't guarantee a good investment in every AI stock. Three ETFs that screen for cash flow and balance sheet strength could help.",
+      "link": "https://www.fool.com/investing/2026/12/24/nvidia-flagged-new-risk-for-ai-boom-where-id-invest-instead-in-2027/?.tsrc=rss"
+    },
+    {
+      "title": "Jim Cramer splits Nvidia and AMD stocks with blunt CEO warning",
+      "summary": "One green session did not erase deeper doubts.",
+      "link": "https://www.thestreet.com/investing/stocks/jim-cramer-splits-nvidia-amd-stocks-ceo-warning?.tsrc=rss"
+    },
+    {
+      "title": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
+      "summary": "iPhones got more expensive this year, and I think Apple's new leasing program could be the quiet reason longtime owners keep upgrading anyway.",
+      "link": "https://www.fool.com/investing/2026/12/24/apple-s-new-way-to-pay-for-an-iphone-could-keep-upgrades-coming-in-2027/?.tsrc=rss"
+    },
+    {
+      "title": "Tesla's first Cybercab private owner takes a 'thrilling' inaugural drive",
+      "summary": "Watch a first look inside a Tesla (TSLA) Cybercab as the steering-wheel-free EV drives itself across the street for its very first private delivery. Matt Holmes, founder of the Tesla Owners Club of Austin, Texas, reacts to seeing the vehicle arrive on its own before taking it on a \"thrilling\" inaugural spin. From its low-speed manual joystick and self-charging Supercharger trips to testing out Spa",
+      "link": "https://finance.yahoo.com/video/teslas-first-cybercab-private-owner-takes-a-thrilling-inaugural-drive-160703294.html?.tsrc=rss"
+    },
+    {
+      "title": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors",
+      "summary": "Keep an eye on what Tesla is rolling out of its factories in 2027.",
+      "link": "https://finance.yahoo.com/markets/stocks/article/elon-musks-29990-tesla-cybercab-could-be-a-wake-up-call-for-investors-150000284.html?.tsrc=rss"
+    },
+    {
+      "title": "Tesla's Cybercab turns a $29,990 car into recurring revenue",
+      "summary": "Yahoo Finance Executive Editor Brian Sozzi runs down Tesla's (TSLA) move to turn self-driving into a recurring-revenue business, while cautioning about early limits and regulatory scrutiny, after the company delivered its first privately owned Cybercab at a $29,990 price and a $299 monthly autonomy fee.",
+      "link": "https://finance.yahoo.com/video/teslas-cybercab-turns-a-29990-car-into-recurring-revenue-151357054.html?.tsrc=rss"
+    },
+    {
+      "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
+      "summary": "Yahoo Finance Executive Editor Brian Sozzi lays out three things that the Magnificent Seven needs in 2027 to turn it around after badly lagging the equal-weight S&P 500 in the fourth quarter.",
+      "link": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html?.tsrc=rss"
+    },
+    {
+      "title": "Musk Thinks Cybercab Could Hit “200 Miles per Gallon Equivalent.” That Widens Tesla’s Robotaxi Cost Edge",
+      "summary": "Key TakeawaysTesla’s Cybercab has an EPA rating of 176 MPGe, about 20% better than the Lucid Air Pure, and Elon Musk says 200 MPGe might be possible. At 200 MPGe, Cybercab’s electricity cost would drop by about a third of a cent a mile, to about 2.",
+      "link": "https://www.tikr.com/blog/musk-thinks-cybercab-could-hit-200-miles-per-gallon-equivalent-that-widens-teslas-robotaxi-cost-edge?ref=yahoofinance&tlnk=yf-261224-vg39hqmv&.tsrc=rss"
+    },
+    {
+      "title": "Trump Reportedly Backs Down From Veto Threat On Sweeping Chip Export Bill: Rare-Earth Stocks Rebound",
+      "summary": "“I’m not going to do a veto,” President Trump told NBC News.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-backs-down-from-veto-threat-on-sweeping-chip-export-bill-rare-earth-stocks-rebound/cNdld1ARaJA?.tsrc=rss"
+    },
+    {
+      "title": "AMD CEO Lisa Su Sold 40,000 Shares at About $411 This Month. Now the Stock Trades Near $490 and Is Up 129% This Year",
+      "summary": "AMD's CEO cashed out part of her stake just before the shares kept climbing, and the chipmaker says demand outruns supply. Does the insider sale signal caution, or does the real risk lurk elsewhere in the AI trade?",
+      "link": "https://247wallst.com/investing/2026/12/24/amd-ceo-lisa-su-sold-40000-shares-at-about-411-this-month-now-the-stock-trades-near-490-and-is-up-129-this-year/?.tsrc=rss"
+    },
+    {
+      "title": "Wall Street Expects AMD Stock to Jump 33% by the End of 2027. Can It Deliver?",
+      "summary": "AMD stock has delivered impressive gains in 2026 despite recent volatility, and it could sustain its momentum in the New Year.",
+      "link": "https://www.fool.com/investing/2026/12/24/wall-street-expects-amd-stock-to-jump-33-by-the-end-of-2027-can-it-deliver/?.tsrc=rss"
+    },
+    {
+      "title": "Prediction: The Biggest Stock Market Surprise of 2027 Could Be AMD",
+      "summary": "AMD just posted the biggest quarter in its history, and its CEO is promising something far larger next year. Wall Street is already bullish, but the real question is what the chip giant must get right to justify a much loftier price.",
+      "link": "https://247wallst.com/investing/2026/12/24/prediction-the-biggest-stock-market-surprise-of-2027-could-be-amd/?.tsrc=rss"
+    },
+    {
+      "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end - CNBC",
+      "summary": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end CNBC",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv?oc=5"
+    },
+    {
+      "title": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
+      "summary": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5"
+    },
+    {
+      "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
+      "summary": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5"
+    },
+    {
+      "title": "Markets News, Dec. 24, 2026: Stocks End Day Higher, Finish Week With Gains - Investopedia",
+      "summary": "Markets News, Dec. 24, 2026: Stocks End Day Higher, Finish Week With Gains Investopedia",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZmhKM0hYcVl0eUFmdHpGeW90Nk53LU5wT1hCczVCYlBBUDFpNFRVYnRrd2ZpamttWm5rdlZxcmw2aF9ZS2dIX2ZRSXBZX05YWVkwZ04wVHQ0QUxyNl9wNDNrRlhJdFN1Mjh2MXNXNVMtdV9jWjg2UDFWRlpSNzl0bFVEYzVPemJLUW5iWFA5M3pjYTVpbGxuTXZn?oc=5"
+    },
+    {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges - Yahoo Finance",
+      "summary": "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges Yahoo FinanceDow closes above 50,000 as year-end rally gains steam, U.S.-China trade truce extended CNBCUS Stock Futures Steady Ahead of Inflation Report: Markets Wrap Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMHlVREFpald3MWNUaElIWmpyYW9meTJBbHZHcGZzeTlKWjBjanFXZHB3N1haMWxHTE9wVGtXZ0YzOEljYVBLV253MmhmVGI3cTVnekFENFFmRjFsRWZKSkl5bTQzN0FMN0FKNGRXN0J1bzlXQk1vVk0yREVBV3NmWnZ6UnFPV0NINEl3a2Z0TWcwTXV2T1UwTE1ab25IREpWLWxIVFhHM0UyS2QzT2ZvNGZR?oc=5"
+    },
+    {
+      "title": "What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond - Nasdaq",
+      "summary": "What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjUwSm9MTjA5M0FUTi1UQTFSZkozLXdtRkM1X0VCRTZxQ1otSVBtam1oSVAyaUFLdUVPbGRfUHo4RWlWQnNBeWk3WlRMcXpyd1NUaGlmRnZrSFlhM1FPTXRHeFhyTVh2bW1zN1d0b3BndFRoeVAtaGZjT2NwVGd6SXByeFVMU3UxbXBVT2YyOGQzTXQwd2xEXzl3b0pKc1hPSHpma3o2VzBkZ2Jj?oc=5"
+    }
+  ],
+  "us_date": "12/24",
+  "generated_at": "2026-12-25T10:28:55.144553+09:00"
+}
