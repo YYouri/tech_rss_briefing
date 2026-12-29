@@ -1,40 +1,5 @@
 [
   {
-    "topic": "AI Data Center",
-    "title": "AI 데이터센터 전력과 냉각, 핵심 인프라 이해",
-    "url": "",
-    "tags": "AI 데이터센터, 데이터센터 전력, 액체 냉각, AI 인프라, 클라우드 인프라, KPC정보관리기술사",
-    "date": "2026-11-24T05:07:28.305184"
-  },
-  {
-    "topic": "Zero Trust",
-    "title": "제로 트러스트, AI·양자 시대 생존 전략",
-    "url": "",
-    "tags": "Zero Trust, 제로트러스트, 보안아키텍처, 양자내성암호, AI보안, KPC정보관리기술사",
-    "date": "2026-11-26T03:22:14.355570"
-  },
-  {
-    "topic": "Digital Twin",
-    "title": "디지털 트윈이 바꾸는 제조·의료의 미래",
-    "url": "",
-    "tags": "Digital Twin, 디지털 트윈, 제조 디지털 트윈, 산업 디지털 트윈, 의료 디지털 트윈, KPC정보관리기술사",
-    "date": "2026-11-27T03:25:59.723975"
-  },
-  {
-    "topic": "LLM Inference",
-    "title": "LLM Inference 비용 줄이는 최적화 전략",
-    "url": "",
-    "tags": "LLM 추론, AI 추론 최적화, KV 캐시, 배치 추론, vLLM, KPC정보관리기술사",
-    "date": "2026-11-28T03:01:50.096978"
-  },
-  {
-    "topic": "Physical AI",
-    "title": "피지컬 AI, 제조·로봇 움직이는 실체형 AI",
-    "url": "",
-    "tags": "Physical AI, 피지컬 AI, 로봇 AI, 제조 AI, 디지털 트윈, KPC정보관리기술사",
-    "date": "2026-11-29T01:47:52.857854"
-  },
-  {
     "topic": "AI Governance",
     "title": "AI Governance 기업 통제와 책임 체계",
     "url": "",
@@ -68,5 +33,12 @@
     "url": "",
     "tags": "HBM, 고대역폭메모리, AI반도체, 삼성전자, SK하이닉스, KPC정보관리기술사",
     "date": "2026-12-23T00:59:20.002566"
+  },
+  {
+    "topic": "LLM Inference",
+    "title": "LLM Inference 비용 최적화 기술 정리",
+    "url": "",
+    "tags": "LLM Inference, 추론 최적화, KV Cache, vLLM, AI 인프라, KPC정보관리기술사",
+    "date": "2026-12-29T03:25:00.585492"
   }
 ]
