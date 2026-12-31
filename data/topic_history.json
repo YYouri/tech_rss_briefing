@@ -1,12 +1,5 @@
 [
   {
-    "topic": "AI Governance",
-    "title": "AI Governance 기업 통제와 책임 체계",
-    "url": "",
-    "tags": "AI Governance, AI 거버넌스, 기업 AI, AI 책임, AI 통제, KPC정보관리기술사",
-    "date": "2026-11-30T02:23:00.120028"
-  },
-  {
     "topic": "Quantum Computing",
     "title": "Quantum Computing 보안의 미래",
     "url": "",
@@ -40,5 +33,12 @@
     "url": "",
     "tags": "LLM Inference, 추론 최적화, KV Cache, vLLM, AI 인프라, KPC정보관리기술사",
     "date": "2026-12-29T03:25:00.585492"
+  },
+  {
+    "topic": "Physical AI",
+    "title": "Physical AI, 제조 현장 로봇 지능화",
+    "url": "",
+    "tags": "Physical AI, 로보틱스, 스마트팩토리, 자율시스템, 임베디드AI, KPC정보관리기술사",
+    "date": "2026-12-31T01:30:45.711799"
   }
 ]
