@@ -1,0 +1,383 @@
+{
+  "quotes": {
+    "^IXIC": {
+      "symbol": "^IXIC",
+      "name": "나스닥",
+      "kind": "index",
+      "price": 24729.82,
+      "prev": 24936.33,
+      "chg_pct": -0.83,
+      "volume": 7001674000,
+      "market_date_us": "12/30"
+    },
+    "^GSPC": {
+      "symbol": "^GSPC",
+      "name": "S&P500",
+      "kind": "index",
+      "price": 7331.44,
+      "prev": 7393.4,
+      "chg_pct": -0.84,
+      "volume": 1974604000,
+      "market_date_us": "12/30"
+    },
+    "^DJI": {
+      "symbol": "^DJI",
+      "name": "다우존스",
+      "kind": "index",
+      "price": 49962.51,
+      "prev": 50455.94,
+      "chg_pct": -0.98,
+      "volume": 366927464,
+      "market_date_us": "12/30"
+    },
+    "^VIX": {
+      "symbol": "^VIX",
+      "name": "VIX",
+      "kind": "index",
+      "price": 16.82,
+      "prev": 15.55,
+      "chg_pct": 8.17,
+      "volume": 0,
+      "market_date_us": "12/30"
+    },
+    "^SOX": {
+      "symbol": "^SOX",
+      "name": "필라델피아반도체지수",
+      "kind": "index",
+      "price": 9491.35,
+      "prev": 9634.8,
+      "chg_pct": -1.49,
+      "volume": 0,
+      "market_date_us": "12/30"
+    },
+    "DX-Y.NYB": {
+      "symbol": "DX-Y.NYB",
+      "name": "달러인덱스",
+      "kind": "macro",
+      "price": 106.97,
+      "prev": 106.81,
+      "chg_pct": 0.15,
+      "volume": 0,
+      "market_date_us": "12/30"
+    },
+    "CL=F": {
+      "symbol": "CL=F",
+      "name": "WTI유가",
+      "kind": "macro",
+      "price": 77.74,
+      "prev": 81.29,
+      "chg_pct": -4.37,
+      "volume": 0,
+      "market_date_us": "12/30"
+    },
+    "GC=F": {
+      "symbol": "GC=F",
+      "name": "금선물",
+      "kind": "macro",
+      "price": 3521.6,
+      "prev": 3618.6,
+      "chg_pct": -2.68,
+      "volume": 0,
+      "market_date_us": "12/30"
+    },
+    "USDKRW=X": {
+      "symbol": "USDKRW=X",
+      "name": "원달러환율",
+      "kind": "macro",
+      "price": 1332.98,
+      "prev": 1330.55,
+      "chg_pct": 0.18,
+      "volume": 0,
+      "market_date_us": "12/30"
+    },
+    "QQQ": {
+      "symbol": "QQQ",
+      "name": "나스닥100 ETF",
+      "kind": "etf",
+      "price": 669.63,
+      "prev": 674.72,
+      "chg_pct": -0.75,
+      "volume": 29609309,
+      "market_date_us": "12/30"
+    },
+    "SOXX": {
+      "symbol": "SOXX",
+      "name": "반도체 ETF",
+      "kind": "etf",
+      "price": 137.82,
+      "prev": 139.97,
+      "chg_pct": -1.54,
+      "volume": 16737339,
+      "market_date_us": "12/30"
+    },
+    "XLF": {
+      "symbol": "XLF",
+      "name": "금융 ETF",
+      "kind": "etf",
+      "price": 55.43,
+      "prev": 55.97,
+      "chg_pct": -0.96,
+      "volume": 18750389,
+      "market_date_us": "12/30"
+    },
+    "EWY": {
+      "symbol": "EWY",
+      "name": "한국 ETF(EWY)",
+      "kind": "kr_proxy",
+      "price": 123.73,
+      "prev": 124.86,
+      "chg_pct": -0.91,
+      "volume": 9171531,
+      "market_date_us": "12/30"
+    },
+    "NVDA": {
+      "symbol": "NVDA",
+      "name": "엔비디아",
+      "kind": "stock",
+      "price": 136.67,
+      "prev": 140.11,
+      "chg_pct": -2.46,
+      "volume": 156153949,
+      "market_date_us": "12/30"
+    },
+    "AMD": {
+      "symbol": "AMD",
+      "name": "AMD",
+      "kind": "stock",
+      "price": 473.05,
+      "prev": 476.95,
+      "chg_pct": -0.82,
+      "volume": 12925713,
+      "market_date_us": "12/30"
+    },
+    "INTC": {
+      "symbol": "INTC",
+      "name": "인텔",
+      "kind": "stock",
+      "price": 56.57,
+      "prev": 57.5,
+      "chg_pct": -1.62,
+      "volume": 55790983,
+      "market_date_us": "12/30"
+    },
+    "TSM": {
+      "symbol": "TSM",
+      "name": "TSMC",
+      "kind": "stock",
+      "price": 341.38,
+      "prev": 342.59,
+      "chg_pct": -0.35,
+      "volume": 7196799,
+      "market_date_us": "12/30"
+    },
+    "AAPL": {
+      "symbol": "AAPL",
+      "name": "애플",
+      "kind": "stock",
+      "price": 339.98,
+      "prev": 343.4,
+      "chg_pct": -1.0,
+      "volume": 27437720,
+      "market_date_us": "12/30"
+    },
+    "MSFT": {
+      "symbol": "MSFT",
+      "name": "마이크로소프트",
+      "kind": "stock",
+      "price": 462.17,
+      "prev": 461.84,
+      "chg_pct": 0.07,
+      "volume": 14652285,
+      "market_date_us": "12/30"
+    },
+    "TSLA": {
+      "symbol": "TSLA",
+      "name": "테슬라",
+      "kind": "stock",
+      "price": 387.54,
+      "prev": 384.24,
+      "chg_pct": 0.86,
+      "volume": 19469277,
+      "market_date_us": "12/30"
+    },
+    "AMZN": {
+      "symbol": "AMZN",
+      "name": "아마존",
+      "kind": "stock",
+      "price": 271.84,
+      "prev": 273.99,
+      "chg_pct": -0.78,
+      "volume": 24244334,
+      "market_date_us": "12/30"
+    },
+    "GOOGL": {
+      "symbol": "GOOGL",
+      "name": "알파벳",
+      "kind": "stock",
+      "price": 282.05,
+      "prev": 285.55,
+      "chg_pct": -1.23,
+      "volume": 20935646,
+      "market_date_us": "12/30"
+    },
+    "META": {
+      "symbol": "META",
+      "name": "메타",
+      "kind": "stock",
+      "price": 705.19,
+      "prev": 722.07,
+      "chg_pct": -2.34,
+      "volume": 10554135,
+      "market_date_us": "12/30"
+    },
+    "005930.KS": {
+      "symbol": "005930.KS",
+      "name": "삼성전자(KRX, 전일 종가)",
+      "kind": "kr_actual",
+      "price": 176100.0,
+      "prev": 176100.0,
+      "chg_pct": 0.0,
+      "volume": 13174426,
+      "market_date_us": "12/30"
+    },
+    "000660.KS": {
+      "symbol": "000660.KS",
+      "name": "SK하이닉스(KRX, 전일 종가)",
+      "kind": "kr_actual",
+      "price": 1124000.0,
+      "prev": 1124000.0,
+      "chg_pct": 0.0,
+      "volume": 1811962,
+      "market_date_us": "12/30"
+    }
+  },
+  "news": [
+    {
+      "title": "Is The Stock Market Open On New Year’s Eve? Here Are NYSE, Nasdaq Trading Hours Heading Into 2027",
+      "summary": "The S&P 500 risks ending the year with four consecutive monthly losses for the first time since 1941.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/is-stock-market-open-new-year-eve-nyse-nasdaq-trading-hours-2027/cN3GYYLRaXd?.tsrc=rss"
+    },
+    {
+      "title": "U.S. stock futures steady after Wall Street’s third straight decline",
+      "summary": "Investing.com-- U.S. stock futures were little changed on Wednesday evening after Wall Street declined for a third consecutive session, as investors weighed a more hawkish Federal Reserve outlook and persistent concerns over artificial intelligence valuations.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-010219634.html?.tsrc=rss"
+    },
+    {
+      "title": "If a Stock Market Crash Does Hit in 2027, History Says How This Kind of Year Tends to Finish",
+      "summary": "How much stocks rise before a sell-off could decide how the year turns out.",
+      "link": "https://www.fool.com/investing/2026/12/30/if-a-stock-market-crash-does-hit-in-2027-history-says-how-this-kind-of-year-tends-to-finish/?.tsrc=rss"
+    },
+    {
+      "title": "PPL (PPL) Falls More Steeply Than Broader Market: What Investors Need to Know",
+      "summary": "In the most recent trading session, PPL (PPL) closed at $32.9, indicating a -1.32% shift from the previous trading day.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ppl-ppl-falls-more-steeply-221505585.html?.tsrc=rss"
+    },
+    {
+      "title": "Dominion Energy (D) Suffers a Larger Drop Than the General Market: Key Insights",
+      "summary": "In the latest trading session, Dominion Energy (D) closed at $66.26, marking a -1.21% move from the previous day.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dominion-energy-d-suffers-larger-221505358.html?.tsrc=rss"
+    },
+    {
+      "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
+      "summary": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill.",
+      "link": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html?.tsrc=rss"
+    },
+    {
+      "title": "OpenAI's chip bet could change its IPO story",
+      "summary": "Google (GOOG) showed with Gemini 4 Neon how custom silicon can deliver an edge on cost and pricing, and now OpenAI (OPAI.PVT) wants the same with Jalapeño. Deirdre Bosa argues the chip may not fix OpenAI's (OPAI.PVT) losses before an IPO, but it could change the narrative. Daniel Newman, CEO of The Futurum Group, joins to discuss the chip race and the Big Tech balance sheets behind it.",
+      "link": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html?.tsrc=rss"
+    },
+    {
+      "title": "Nvidia-linked stock hits 52-week high despite declining revenue",
+      "summary": "The cybersecurity company Rapid7’s collaboration with Nvidia comes as it attempts to revive revenue growth.",
+      "link": "https://www.thestreet.com/investing/stocks/rapid7-nvidia-linked-stock-hits-52-week-high-despite-declining-revenue?.tsrc=rss"
+    },
+    {
+      "title": "What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI?",
+      "summary": "Nvidia (NasdaqGS:NVDA) CEO Jensen Huang is set to testify before Congress in a high profile hearing on artificial intelligence regulation. Huang will appear alongside several other major tech CEOs in a joint session focused on AI guardrails, cybersecurity and safety standards. Lawmakers are expected to question Nvidia on its role in AI infrastructure and how its technology aligns with emerging fed",
+      "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-ceo-jensen-huang-010924170.html?.tsrc=rss"
+    },
+    {
+      "title": "Elon Musk’s Nvidia post misses a big 2027 stock warning",
+      "summary": "His brief X defense skips a bigger test.",
+      "link": "https://www.thestreet.com/investing/stocks/elon-musk-nvidia-post-misses-2027-stock-warning?.tsrc=rss"
+    },
+    {
+      "title": "Longtime Tesla Skeptic Says Years Of Underperformance Are Fueling His Newfound Bull Case",
+      "summary": "“As a value investor, I LIKE the fact that TSLA has performed so badly – it’s one of the reasons I think it could outperform over the next year,” the bear-turned-bull said in a post on X.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/longtime-tesla-skeptic-says-years-of-underperformance-are-fueling-his-newfound-bull-case/cNdzikoRaX2?.tsrc=rss"
+    },
+    {
+      "title": "Bad Timing for Tesla: Its Door Handle Probe Now Covers 3.7 Million Vehicles Across 5 Models",
+      "summary": "Key TakeawaysTesla (TSLA) faces an expanded U. S.",
+      "link": "https://www.tikr.com/blog/bad-timing-for-tesla-its-door-handle-probe-now-covers-3-7-million-vehicles-across-5-models?ref=yahoofinance&tlnk=yf-261230-jcx6x7x9&.tsrc=rss"
+    },
+    {
+      "title": "The Biggest Stock Market Losers of 2026 Could Be 2027's Winners. Here Are 3 to Watch.",
+      "summary": "Nvidia, Alphabet, and Tesla could experience major rebounds.",
+      "link": "https://www.fool.com/investing/2026/12/30/the-biggest-stock-market-losers-of-2026-could-be-2027-s-winners-here-are-3-to-watch/?.tsrc=rss"
+    },
+    {
+      "title": "Cathie Wood's $3.3 Million Tesla Stock Sale Hides a Big Twist",
+      "summary": "ARK Invest's sole Tuesday trade was tiny--yet the timing right before Saturday's delivery report says plenty",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-woods-3-3-million-231249478.html?.tsrc=rss"
+    },
+    {
+      "title": "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
+      "summary": "Broadcom is a top AI stock pick for 2027.",
+      "link": "https://www.fool.com/investing/2026/12/30/not-nvidia-not-amd-this-is-the-ai-computing-stock-i-m-eyeing-in-2027/?.tsrc=rss"
+    },
+    {
+      "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?",
+      "summary": "AMD's growth is poised to accelerate in 2027, but will that be enough to outperform Nvidia?",
+      "link": "https://www.fool.com/investing/2026/12/30/amd-stock-has-beaten-nvidia-stock-this-year-can-it-crush-its-rival-once-again-in-2027/?.tsrc=rss"
+    },
+    {
+      "title": "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027",
+      "summary": "Nvidia and AMD both have strong upside in 2027, but one looks like the better buy.",
+      "link": "https://www.fool.com/investing/2026/12/30/nvidia-vs-amd-my-prediction-is-that-a-usd5-000-investment-in-this-stock-will-be-worth-more-by-year-end-2027/?.tsrc=rss"
+    },
+    {
+      "title": "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers",
+      "summary": "OpenAI hardware chief Richard Ho told Semafor that AI-driven optimization could eventually push the company to build its own chip fabrication plants.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/open-ai-reportedly-weighs-full-vertical-integration-as-ai-reshapes-silicon-and-data-centers/cNdzLKLRaXT?.tsrc=rss"
+    },
+    {
+      "title": "‘We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,’ Says Elon Musk. NVIDIA Is Down 26% This Year. Here’s What It Means for a 62-Year-Old With $200,000 in NVIDIA",
+      "summary": "Elon Musk's AI unit is running more than a million of NVIDIA's top chips, yet the stock keeps sliding. For investors close to retirement with a huge position, the gap between booming demand and a falling share price raises a hard question.",
+      "link": "https://247wallst.com/investing/2026/12/30/we-now-have-over-1-2m-blackwells-of-which-1m-are-gb300s-operational-says-elon-musk-nvidia-is-down-26-this-year-heres-what-it-means-for-a-62-year-old-with-200000-in-nvidia/?.tsrc=rss"
+    },
+    {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes - Yahoo Finance",
+      "summary": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes Yahoo FinanceDow drops nearly 500 points as tech weakness drags market to a third losing day CNBCStock Market News, Dec. 30, 2026: Stocks Continue Slide as Investors Digest Fed Minutes WSJStock Market Today: Dow closes down by nearly 500 points, S&P 500 and Nasdaq also fall as Fed minutes sugge",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnM3Y2M4cGZmVGRMXzdaUUNHNktqRGoxazVmTGUtS0FMOGhqeGlRSG1pNUw1NnVkZEJmZklHV2N3bTdQUmZfaUJmRmtVTHZNVDM4UlZaOFRQcU4ydU1OQ01LZ3JiSlFDZ1UyNVVWR0dudzlzYnhoMGN4aUxCRU43eVZRVXVrckxnaEk5dEZQcUhENWpPejJNeVBSYU96M3hQMzYwdGJSSzBMckV3YnU3VVZn?oc=5"
+    },
+    {
+      "title": "Markets News, Dec. 28, 2026: Major Indexes Fall to Start Holiday-Shortened Week After U.S. Launches Strikes Against Cuba - Investopedia",
+      "summary": "Markets News, Dec. 28, 2026: Major Indexes Fall to Start Holiday-Shortened Week After U.S. Launches Strikes Against Cuba Investopedia",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRWJGS1BLWFlqemdsX2ZsTXFncW91MURmcGFUNXctaURvdjVEdnlqUXdrRVA1eVh4OUZhNTVQT29MYXNPZlFULU5VcEJxRnNSVVBEWDV3d3FiVEFxOW5ibGl3V3RWU25XazUyMFdYc3NyVklJUDlpSE8xOS1uVk83aE4yWXRkVkdZa2dvNFBfaWk1UEZ6TWtNM2hR?oc=5"
+    },
+    {
+      "title": "US stock market today: Dow Jones and S&P 500 declined as Fed signals more rate hikes in 2027 - Beinsure",
+      "summary": "US stock market today: Dow Jones and S&P 500 declined as Fed signals more rate hikes in 2027 Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU0hfcXpmYkt4TjNBTXNycFlMQjJZamJ5bHFydWpvOW9MMHUzTlp0Yk4wdGtCNHFyQTFCZlhWUWItQ29XeTFUNW9DSy1oSUxRYlNUb09VdGVxb1h5Y1FTRzJkc0ZJV1JxcGhYVXVaem0tLWx1ZnBJWkJQeDBNNXRoTmN0QjRkY2FRMjlRa0pLRloyWTVmLTZjbmpGdnRiNlE?oc=5"
+    },
+    {
+      "title": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap - Bloomberg.com",
+      "summary": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5"
+    },
+    {
+      "title": "Equities end lower as AI worries, rising yields stir caution - Reuters",
+      "summary": "Equities end lower as AI worries, rising yields stir caution Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5"
+    },
+    {
+      "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia - Al Jazeera",
+      "summary": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOElEMEhRMnhUNUZ2end1dFF4NGwwd1gwYW4tUlYwNlVOaGZVWjRqOUFmZWQ0NXBIQm1SVjZxS2k2M0FrUUxQTUhheGloVFdUbTl6YmNvempoOE84eXB0cmtIaVRiS0FJZkNZZmo0bV84RlBFUVlJU0Qzc2tQb01kem8wZTVBX1pPRVlYTkd5LS0yX3NFcHFiWUVHdjBWcVA0ZkRuZlFtbE5TNUJ3RWNYOThiUkdoY1XSAbwBQVVfeXFMTmN2T3dZQ0o5NWlsSXFWRk5rRVIzZlZiNk9aUGVQVHNMWGVZNUloZ2VIOWs5blhUd3g0MFo2WXRkd0htWXNDekNFeXpfendQbTJhak1XX2cxVzNPdkttN2M0d0RaRzk5Wl90dzZoTTdPMVNSLU15eGtrUlNkbVRwTnJ0MEFXcjhxeEV2eWlWRVYwUENEcDBMRFVBeWlGSF9tU2YwczlhaTlUSlRIYWF1eFBrYk5qa3lDcTZmQVA?oc=5"
+    }
+  ],
+  "us_date": "12/30",
+  "generated_at": "2026-12-31T10:46:51.709274+09:00"
+}
