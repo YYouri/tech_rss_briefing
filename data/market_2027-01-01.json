@@ -1,0 +1,383 @@
+{
+  "quotes": {
+    "^IXIC": {
+      "symbol": "^IXIC",
+      "name": "나스닥",
+      "kind": "index",
+      "price": 24493.17,
+      "prev": 24729.82,
+      "chg_pct": -0.96,
+      "volume": 5893253000,
+      "market_date_us": "12/31"
+    },
+    "^GSPC": {
+      "symbol": "^GSPC",
+      "name": "S&P500",
+      "kind": "index",
+      "price": 7265.61,
+      "prev": 7331.44,
+      "chg_pct": -0.9,
+      "volume": 2139651000,
+      "market_date_us": "12/31"
+    },
+    "^DJI": {
+      "symbol": "^DJI",
+      "name": "다우존스",
+      "kind": "index",
+      "price": 49520.78,
+      "prev": 49962.51,
+      "chg_pct": -0.88,
+      "volume": 373683592,
+      "market_date_us": "12/31"
+    },
+    "^VIX": {
+      "symbol": "^VIX",
+      "name": "VIX",
+      "kind": "index",
+      "price": 17.69,
+      "prev": 16.82,
+      "chg_pct": 5.17,
+      "volume": 0,
+      "market_date_us": "12/31"
+    },
+    "^SOX": {
+      "symbol": "^SOX",
+      "name": "필라델피아반도체지수",
+      "kind": "index",
+      "price": 9339.92,
+      "prev": 9491.35,
+      "chg_pct": -1.6,
+      "volume": 0,
+      "market_date_us": "12/31"
+    },
+    "DX-Y.NYB": {
+      "symbol": "DX-Y.NYB",
+      "name": "달러인덱스",
+      "kind": "macro",
+      "price": 107.45,
+      "prev": 107.0,
+      "chg_pct": 0.42,
+      "volume": 0,
+      "market_date_us": "12/31"
+    },
+    "CL=F": {
+      "symbol": "CL=F",
+      "name": "WTI유가",
+      "kind": "macro",
+      "price": 80.64,
+      "prev": 79.89,
+      "chg_pct": 0.94,
+      "volume": 0,
+      "market_date_us": "12/31"
+    },
+    "GC=F": {
+      "symbol": "GC=F",
+      "name": "금선물",
+      "kind": "macro",
+      "price": 3588.9,
+      "prev": 3603.1,
+      "chg_pct": -0.39,
+      "volume": 0,
+      "market_date_us": "12/31"
+    },
+    "USDKRW=X": {
+      "symbol": "USDKRW=X",
+      "name": "원달러환율",
+      "kind": "macro",
+      "price": 1330.31,
+      "prev": 1333.61,
+      "chg_pct": -0.25,
+      "volume": 0,
+      "market_date_us": "12/31"
+    },
+    "QQQ": {
+      "symbol": "QQQ",
+      "name": "나스닥100 ETF",
+      "kind": "etf",
+      "price": 662.52,
+      "prev": 669.63,
+      "chg_pct": -1.06,
+      "volume": 33883396,
+      "market_date_us": "12/31"
+    },
+    "SOXX": {
+      "symbol": "SOXX",
+      "name": "반도체 ETF",
+      "kind": "etf",
+      "price": 135.67,
+      "prev": 137.82,
+      "chg_pct": -1.56,
+      "volume": 19026084,
+      "market_date_us": "12/31"
+    },
+    "XLF": {
+      "symbol": "XLF",
+      "name": "금융 ETF",
+      "kind": "etf",
+      "price": 54.9,
+      "prev": 55.43,
+      "chg_pct": -0.96,
+      "volume": 25987359,
+      "market_date_us": "12/31"
+    },
+    "EWY": {
+      "symbol": "EWY",
+      "name": "한국 ETF(EWY)",
+      "kind": "kr_proxy",
+      "price": 123.33,
+      "prev": 123.73,
+      "chg_pct": -0.32,
+      "volume": 8047906,
+      "market_date_us": "12/31"
+    },
+    "NVDA": {
+      "symbol": "NVDA",
+      "name": "엔비디아",
+      "kind": "stock",
+      "price": 134.85,
+      "prev": 136.67,
+      "chg_pct": -1.33,
+      "volume": 139787428,
+      "market_date_us": "12/31"
+    },
+    "AMD": {
+      "symbol": "AMD",
+      "name": "AMD",
+      "kind": "stock",
+      "price": 466.37,
+      "prev": 473.05,
+      "chg_pct": -1.41,
+      "volume": 15737914,
+      "market_date_us": "12/31"
+    },
+    "INTC": {
+      "symbol": "INTC",
+      "name": "인텔",
+      "kind": "stock",
+      "price": 55.52,
+      "prev": 56.57,
+      "chg_pct": -1.86,
+      "volume": 57295094,
+      "market_date_us": "12/31"
+    },
+    "TSM": {
+      "symbol": "TSM",
+      "name": "TSMC",
+      "kind": "stock",
+      "price": 339.09,
+      "prev": 341.38,
+      "chg_pct": -0.67,
+      "volume": 7391703,
+      "market_date_us": "12/31"
+    },
+    "AAPL": {
+      "symbol": "AAPL",
+      "name": "애플",
+      "kind": "stock",
+      "price": 337.33,
+      "prev": 339.98,
+      "chg_pct": -0.78,
+      "volume": 26226685,
+      "market_date_us": "12/31"
+    },
+    "MSFT": {
+      "symbol": "MSFT",
+      "name": "마이크로소프트",
+      "kind": "stock",
+      "price": 457.31,
+      "prev": 462.17,
+      "chg_pct": -1.05,
+      "volume": 14545148,
+      "market_date_us": "12/31"
+    },
+    "TSLA": {
+      "symbol": "TSLA",
+      "name": "테슬라",
+      "kind": "stock",
+      "price": 389.99,
+      "prev": 387.54,
+      "chg_pct": 0.63,
+      "volume": 24078697,
+      "market_date_us": "12/31"
+    },
+    "AMZN": {
+      "symbol": "AMZN",
+      "name": "아마존",
+      "kind": "stock",
+      "price": 270.02,
+      "prev": 271.84,
+      "chg_pct": -0.67,
+      "volume": 24728419,
+      "market_date_us": "12/31"
+    },
+    "GOOGL": {
+      "symbol": "GOOGL",
+      "name": "알파벳",
+      "kind": "stock",
+      "price": 281.25,
+      "prev": 282.05,
+      "chg_pct": -0.28,
+      "volume": 20620335,
+      "market_date_us": "12/31"
+    },
+    "META": {
+      "symbol": "META",
+      "name": "메타",
+      "kind": "stock",
+      "price": 703.13,
+      "prev": 705.19,
+      "chg_pct": -0.29,
+      "volume": 14042412,
+      "market_date_us": "12/31"
+    },
+    "005930.KS": {
+      "symbol": "005930.KS",
+      "name": "삼성전자(KRX, 전일 종가)",
+      "kind": "kr_actual",
+      "price": 176100.0,
+      "prev": 176100.0,
+      "chg_pct": 0.0,
+      "volume": 13174426,
+      "market_date_us": "12/30"
+    },
+    "000660.KS": {
+      "symbol": "000660.KS",
+      "name": "SK하이닉스(KRX, 전일 종가)",
+      "kind": "kr_actual",
+      "price": 1124000.0,
+      "prev": 1124000.0,
+      "chg_pct": 0.0,
+      "volume": 1811962,
+      "market_date_us": "12/30"
+    }
+  },
+  "news": [
+    {
+      "title": "Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.",
+      "summary": "Investors in Vanguard's popular index fund have missed out on surprisingly little so far.",
+      "link": "https://www.fool.com/investing/2026/12/31/your-s-and-p-500-index-fund-doesn-t-own-spacex-or-anthropic-here-s-my-estimate-of-the-cost-so-far-on-every-usd10-000/?.tsrc=rss"
+    },
+    {
+      "title": "Why VICI Properties Inc. (VICI) Dipped More Than Broader Market Today",
+      "summary": "In the most recent trading session, VICI Properties Inc. (VICI) closed at $23.23, indicating a -1.36% shift from the previous trading day.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-vici-properties-inc-vici-221505580.html?.tsrc=rss"
+    },
+    {
+      "title": "Why Teladoc (TDOC) Dipped More Than Broader Market Today",
+      "summary": "In the closing of the recent trading day, Teladoc (TDOC) stood at $7.72, denoting a -1.91% move from the preceding trading day.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-teladoc-tdoc-dipped-more-221504626.html?.tsrc=rss"
+    },
+    {
+      "title": "SolarEdge Technologies (SEDG) Dips More Than Broader Market: What You Should Know",
+      "summary": "In the closing of the recent trading day, SolarEdge Technologies (SEDG) stood at $19.69, denoting a -1.25% move from the preceding trading day.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/solaredge-technologies-sedg-dips-more-221504451.html?.tsrc=rss"
+    },
+    {
+      "title": "Why Clearway Energy (CWEN) Dipped More Than Broader Market Today",
+      "summary": "Clearway Energy (CWEN) concluded the recent trading session at $32.05, signifying a -1.29% move from its prior day's close.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-clearway-energy-cwen-dipped-221504655.html?.tsrc=rss"
+    },
+    {
+      "title": "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility",
+      "summary": "Wall Street's fear gauge spiked, retreated, and jumped again. These weeks showed that trying to sell and buy back in can cause trouble.",
+      "link": "https://www.fool.com/investing/2026/12/31/biggest-lesson-for-investors-after-month-of-stock-market-volatility/?.tsrc=rss"
+    },
+    {
+      "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+      "summary": "Space Exploration Technologies is getting the chips it needs at a critical time in its AI data center infrastructure expansion.",
+      "link": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/?.tsrc=rss"
+    },
+    {
+      "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
+      "summary": "Nvidia could spring a big surprise in the New Year.",
+      "link": "https://www.fool.com/investing/2026/12/31/prediction-nvidia-stock-will-trade-at-this-price-by-the-end-of-2027/?.tsrc=rss"
+    },
+    {
+      "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
+      "summary": "Today, Dec. 31, 2026, Nvidia shares slid as investors weighed semiconductor chip export-compliance scrutiny.",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/?.tsrc=rss"
+    },
+    {
+      "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
+      "summary": "Tech stocks have pulled back in recent months, giving long-term investors a chance to buy them at more attractive prices.",
+      "link": "https://www.fool.com/investing/2026/12/31/3-tech-giants-to-buy-in-january-and-hold-for-20-years/?.tsrc=rss"
+    },
+    {
+      "title": "Tesla debuts Optimus V3 in action",
+      "summary": "Tesla on Thursday showed its third-generation Optimus humanoid robot in action for the first time, nine months after the company had planned to unveil it.",
+      "link": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html?.tsrc=rss"
+    },
+    {
+      "title": "Watch Telsa’s Optimus Gen 3 robots face off in a soccer match",
+      "summary": "Tesla (TSLA) released a new video showing Optimus Gen 3 humanoid robots matched up against each other in a soccer match that the company said was fully autonomous.",
+      "link": "https://finance.yahoo.com/video/watch-telsas-optimus-gen-3-robots-face-off-in-a-soccer-match-175813517.html?.tsrc=rss"
+    },
+    {
+      "title": "Tesla’s Robotaxi Fleet Passes 20 Million Autonomous Miles. So When Do the Miles Show Up in Revenue?",
+      "summary": "Key TakeawaysTesla (TSLA) says its Robotaxi fleet has exceeded 20 million estimated autonomous miles, but the company still doesn’t disclose Robotaxi revenue separately. Alphabet (GOOGL) reports Waymo within its Other Bets segment, which recorded a $2.",
+      "link": "https://www.tikr.com/blog/teslas-robotaxi-fleet-passes-20-million-autonomous-miles-so-when-do-the-miles-show-up-in-revenue?ref=yahoofinance&tlnk=yf-261231-jhx96934&.tsrc=rss"
+    },
+    {
+      "title": "Lucid Has Its Challenges, But LCID Stock Looks Too Cheap to Ignore Now",
+      "summary": "LCID stock crashed in 2026. While the company faces several challenges, I believe shares are now too cheap to ignore.",
+      "link": "https://www.barchart.com/story/news/9497876/lucid-has-its-challenges-but-lcid-stock-looks-too-cheap-to-ignore-now?.tsrc=rss"
+    },
+    {
+      "title": "Musk Calls Cybercab “a Gamechanger.” Gary Marcus’s No Highways and 50 MPH Cap Say It’s Still Early",
+      "summary": "Key TakeawaysElon Musk called Cybercab “a gamechanger” on Dec. 30.",
+      "link": "https://www.tikr.com/blog/musk-calls-cybercab-a-gamechanger-gary-marcuss-no-highways-and-50-mph-cap-say-its-still-early?ref=yahoofinance&tlnk=yf-261231-g632g7g7&.tsrc=rss"
+    },
+    {
+      "title": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
+      "summary": "Interestingly, the faster-growing of these two chipmakers also looks less expensive based on next year's expected earnings.",
+      "link": "https://www.fool.com/investing/2026/12/31/intel-stock-is-up-about-50-in-2026-and-amd-s-has-more-than-doubled-my-choice-between-them-for-2027-comes-down-to-price/?.tsrc=rss"
+    },
+    {
+      "title": "Is Advanced Micro Devices (AMD) Undervalued After AI Demand Surged?",
+      "summary": "Advanced Micro Devices has delivered a huge run in recent years, and with the stock last closing at US$473.05, the immediate question for investors is whether that price can be backed up by the cash the business is expected to generate. Over the past 3 years, AMD has returned 249.6%, which puts a lot of future cash flow assumptions under the microscope for anyone buying in today. Recent AI focused",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-undervalued-210747090.html?.tsrc=rss"
+    },
+    {
+      "title": "AMD vs. Intel: Here’s the 1 I’d Buy Heading Into 2027",
+      "summary": "AMD is beating Intel where it counts, and it is the cheaper stock, too.",
+      "link": "https://www.fool.com/investing/2026/12/31/amd-vs-intel-here-s-the-1-i-d-buy-heading-into-2027/?.tsrc=rss"
+    },
+    {
+      "title": "OpenAI’s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem",
+      "summary": "Key TakeawaysBroadcom (AVGO) reportedly agreed to lend a customer up to $15. 7 billion to purchase OpenAI’s custom Jalapeño chips.",
+      "link": "https://www.tikr.com/blog/openais-own-chips-just-got-15-7-billion-of-broadcom-financing-amd-has-a-big-problem?ref=yahoofinance&tlnk=yf-261231-rhrj9pm3&.tsrc=rss"
+    },
+    {
+      "title": "KHC, PINS, AMD: Checking In on November's Unusual Options Bets",
+      "summary": "We revisit November's unusual options trades for Kraft Heinz, Pinterest, and AMD, which involved a Bear Call Spread, a long LEAPS call, a Covered Call, and a high-risk, high-reward Double Call Diagonal Spread.",
+      "link": "https://www.barchart.com/story/news/9497476/khc-pins-amd-checking-in-on-november-s-unusual-options-bets?.tsrc=rss"
+    },
+    {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump - Yahoo Finance",
+      "summary": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOFFncjJ5U2JfaGlOaFYtcGhXZzNfRmdWWHVacm9WMU9mVVo3eXA1SW1sNHd1NWo3c0prRnlGN3NmbS10YTJ1c1J3cThzMG9MOHhpUWpXM3RxVnVCemxZQWhDNm9FVGF4NDRUUmVhTTdYUVhMaXROVjlvZWJxM0RaUU5KVjZ3UHo0VmJ4T2Nhb3ZiSUxlRUJqN2JvZFlIM0stNE9jWmE5TjExS3pYRmNGOC1JUlVtb0NtQk15RkQ2NXdESlUtNXZqcWdQcGR6cFNXX3E5dVdzcXBMeGl0bTZGQQ?oc=5"
+    },
+    {
+      "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6% - CNBC",
+      "summary": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6% CNBC",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVEFBeTRRTjBtc0dGbE41VVBQM1JGUWFNTGVScmNyQ3hnTlZPclA5TmpGSzVCQi1Ub0JQMldCZEVuMVBMUkh1WjA2UUpTNDhYRGxxYjVDWXZ1Z0VBVjdTSk5pbmpzRVpDelFOdlJwQ0x4cjF3VkdF0gF8QVVfeXFMT0c5ajZKYWhLR2NZN0xvaG9uZ1V3ZnBrdkhDOTFLaWp5UDU4STdzcmJTcDJvbXM4M2hkT2Z2TUFFUVlYS1ZhNUtJTVBwRldXN2VndlNhNTBMTmhySXVRWExDVGREVmpBR1hQWjZuWFVQUFZjRExMYkFpUHh4dw?oc=5"
+    },
+    {
+      "title": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
+      "summary": "US stocks stumble to end 2026, down for fourth straight day Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5"
+    },
+    {
+      "title": "Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026 - CNN",
+      "summary": "Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026 CNN",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FY3RIZHFpVTdUUW90TDVfMVNRV1hCSWRUMU5LdEhqSl8yNzB1N1hQQzBZY1hYLXAyeU9NQ3pDbm94MWFoaFMwSmhuS2l3X2FZa2hxWWhUV2M5U2duQUZ3TXdDeGRDem80YXRGektB?oc=5"
+    },
+    {
+      "title": "Stock Market on Dec. 31, 2026: Dow, S&P 500 and Nasdaq end lower in the final session of 2026 as investors fret over jumps in oil prices and bond yields — live updates - MarketWatch",
+      "summary": "Stock Market on Dec. 31, 2026: Dow, S&P 500 and Nasdaq end lower in the final session of 2026 as investors fret over jumps in oil prices and bond yields — live updates MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUDNnbVVFVnhCdHNocG51b1JmMnpLM2h2NVlwSzRBOC1pWTBSck1XV0pfSXVPZFFGUXVPUVFvUDR6Z0R4M056OUQxNVV5d1pTT2ZCdHIzdTNCVUxjaWJDaHBCb1hlbFhYamltRTdrTlN4ZUlVemNPZ3ptalBBbGo2dThDd191eUVqWFFZN3VEcFMtcEwwdWFlQ0xzc2JMZl9jRWx4Ti10dHVsTzVjd3BZaUNRS2pia0x5?oc=5"
+    }
+  ],
+  "us_date": "12/31",
+  "generated_at": "2027-01-01T10:57:12.474220+09:00"
+}
